@@ -10,7 +10,7 @@ import capeTownImg from "@/assets/cpt.webp";
 
 const contactItems = [
   { Icon: MapPin, label: "Address", value: "11th Street, Kensington\nCape Town, South Africa, 7405", href: null },
-  { Icon: Phone,  label: "Phone",   value: "+27 62 107 1140",    href: "tel:+27621071140" },
+  { Icon: Phone,  label: "Phone",   value: "+263 71 860 4286",    href: "tel:+263718604286" },
   { Icon: Mail,   label: "Email",   value: "support@camluk.co.za", href: "mailto:support@camluk.co.za" },
   { Icon: Globe,  label: "Website", value: "www.camluk.co.za",   href: "https://www.camluk.co.za" },
 ];
