@@ -6,6 +6,7 @@ export const COURSES = [
     level: 'Beginner',
     duration: '3 Weeks',
     price: 199,
+    priceUsd: 10, // Paynow (Zimbabwe) price in US$ — confirm
     color: 'from-blue-500/20 to-transparent',
     icon: '💻',
     modules: [
@@ -337,6 +338,7 @@ Phishing emails impersonate legitimate organisations to steal login credentials.
     level: 'Beginner',
     duration: '4 Weeks',
     price: 249,
+    priceUsd: 13, // Paynow (Zimbabwe) price in US$ — confirm
     color: 'from-green-500/20 to-transparent',
     icon: '📊',
     modules: [
@@ -669,6 +671,7 @@ Animations control how elements appear on a slide. Use Appear or Fade for bullet
     level: 'Beginner',
     duration: '4 Weeks',
     price: 299,
+    priceUsd: 15, // Paynow (Zimbabwe) price in US$ — confirm
     color: 'from-orange-500/20 to-transparent',
     icon: '🔧',
     modules: [
@@ -902,6 +905,7 @@ A small CR2032 coin cell battery on the motherboard keeps BIOS settings and the 
     level: 'Beginner',
     duration: '6 Weeks',
     price: 349,
+    priceUsd: 18, // Paynow (Zimbabwe) price in US$ — confirm
     color: 'from-purple-500/20 to-transparent',
     icon: '🌐',
     modules: [
@@ -1489,4 +1493,9 @@ export function getProgressPercent(course, completedLessons = []) {
     .flatMap((m) => m.lessons)
     .filter((l) => completedLessons.includes(l.id)).length;
   return Math.round((done / total) * 100);
+}
+
+/** Both prices for display, e.g. "US$10 · R199". */
+export function priceLabel(course) {
+  return course.priceUsd ? `US$${course.priceUsd} · R${course.price}` : `R${course.price}`;
 }

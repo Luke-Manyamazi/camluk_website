@@ -1,0 +1,22 @@
+{
+  "intro-to-computers": {
+    "title": "Introduction to Computers",
+    "zar": 199,
+    "usd": 10
+  },
+  "ms-office-basics": {
+    "title": "Microsoft Office Basics",
+    "zar": 249,
+    "usd": 13
+  },
+  "pc-repairs-basics": {
+    "title": "PC Repairs Basics",
+    "zar": 299,
+    "usd": 15
+  },
+  "intro-to-webdev": {
+    "title": "Introduction to Web Development",
+    "zar": 349,
+    "usd": 18
+  }
+}

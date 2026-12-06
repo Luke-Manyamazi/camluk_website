@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "resources": "python3 scripts/build-resources.py"
+    "resources": "python3 scripts/build-resources.py",
+    "prebuild": "node scripts/export-prices.mjs"
   },
   "dependencies": {
     "firebase": "^10.14.1",

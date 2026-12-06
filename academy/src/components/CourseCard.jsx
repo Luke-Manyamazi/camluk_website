@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { BookOpen, Clock, BarChart2, CheckCircle, Lock } from 'lucide-react';
 import ProgressBar from './ProgressBar';
 import PaymentModal from './PaymentModal';
-import { getTotalLessons, getProgressPercent } from '@/data/courses';
+import { getTotalLessons, getProgressPercent, priceLabel } from '@/data/courses';
 
 const levelColor = {
   Beginner:     'text-green-400 bg-green-400/10',
@@ -36,7 +36,7 @@ export default function CourseCard({ course, enrollment }) {
             </span>
           )}
           {!isPaid && (
-            <span className="text-lg font-bold text-primary">R{course.price}</span>
+            <span className="text-lg font-bold text-primary">{priceLabel(course)}</span>
           )}
         </div>
 
@@ -76,7 +76,7 @@ export default function CourseCard({ course, enrollment }) {
               onClick={() => setShowPayment(true)}
               className="w-full flex items-center justify-center gap-2 bg-primary text-primary-foreground text-sm font-semibold py-2.5 rounded-lg hover:bg-primary/90 transition-colors"
             >
-              <Lock size={14} /> Enroll — R{course.price}
+              <Lock size={14} /> Enroll — {priceLabel(course)}
             </button>
           )}
         </div>

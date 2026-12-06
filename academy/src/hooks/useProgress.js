@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import {
-  doc, getDoc, setDoc, updateDoc,
+  doc, getDoc, updateDoc,
   serverTimestamp, arrayUnion,
 } from 'firebase/firestore';
 import { db } from '@/firebase';
@@ -22,18 +22,6 @@ export function useProgress(courseId) {
       setLoadingProgress(false);
     });
   }, [user, courseId]);
-
-  async function enroll() {
-    const data = {
-      enrolledAt: serverTimestamp(),
-      completedLessons: [],
-      quizScores: {},
-      completed: false,
-      completedAt: null,
-    };
-    await setDoc(ref, data);
-    setProgress(data);
-  }
 
   async function completeLesson(lessonId) {
     if (!progress) return;
@@ -61,5 +49,5 @@ export function useProgress(courseId) {
     setProgress((p) => ({ ...p, completed: true }));
   }
 
-  return { progress, loadingProgress, enroll, completeLesson, saveQuizScore, markCourseComplete };
+  return { progress, loadingProgress, completeLesson, saveQuizScore, markCourseComplete };
 }

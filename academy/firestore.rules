@@ -1,0 +1,37 @@
+rules_version = '2';
+
+// Camluk Academy — Firestore security rules.
+// Publish these in the Firebase console: Firestore Database → Rules.
+//
+// Students can read their own data and record their own progress, but only
+// the payment server (Firebase service account, which bypasses these rules)
+// can create an enrollment or mark a course as paid.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['displayName', 'email', 'createdAt']);
+
+      match /enrollments/{courseId} {
+        allow read: if isOwner(uid);
+        // Progress only, and only on a course the server has marked as paid.
+        allow update: if isOwner(uid)
+          && resource.data.paid == true
+          && request.resource.data.diff(resource.data).affectedKeys()
+               .hasOnly(['completedLessons', 'quizScores', 'completed', 'completedAt']);
+        allow create, delete: if false;
+      }
+    }
+
+    // Payment records are written and read only by the payment server.
+    match /payments/{ref} {
+      allow read, write: if false;
+    }
+  }
+}

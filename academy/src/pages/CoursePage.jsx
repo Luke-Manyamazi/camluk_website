@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
-import { getCourse, getTotalLessons, getProgressPercent } from '@/data/courses';
+import { getCourse, getTotalLessons, getProgressPercent, priceLabel } from '@/data/courses';
 import { useProgress } from '@/hooks/useProgress';
 import Navbar from '@/components/Navbar';
 import ProgressBar from '@/components/ProgressBar';
@@ -93,7 +93,7 @@ export default function CoursePage() {
               onClick={() => setShowPayment(true)}
               className="flex items-center gap-2 bg-primary text-primary-foreground px-4 py-2 rounded-lg text-sm font-semibold hover:bg-primary/90 transition-colors"
             >
-              <Lock size={14} /> Enroll — R{course.price}
+              <Lock size={14} /> Enroll — {priceLabel(course)}
             </button>
           )}
           {isDone && (
@@ -177,7 +177,7 @@ export default function CoursePage() {
                   <p className="text-muted-foreground text-sm mt-2 max-w-sm mx-auto">{course.description}</p>
                 </div>
                 <div className="flex flex-col items-center gap-1">
-                  <span className="text-4xl font-bold text-primary">R{course.price}</span>
+                  <span className="text-4xl font-bold text-primary">{priceLabel(course)}</span>
                   <span className="text-xs text-muted-foreground">Once-off · Lifetime access</span>
                 </div>
                 <ul className="text-sm text-muted-foreground space-y-1 text-left">
@@ -191,7 +191,7 @@ export default function CoursePage() {
                   onClick={() => setShowPayment(true)}
                   className="bg-primary text-primary-foreground font-bold px-8 py-3 rounded-xl hover:bg-primary/90 transition-colors flex items-center gap-2"
                 >
-                  <Lock size={16} /> Enroll for R{course.price}
+                  <Lock size={16} /> Enroll for {priceLabel(course)}
                 </button>
               </div>
             ) : currentLesson ? (
