@@ -46,6 +46,7 @@ jobs:
           # the FTP account opens in the home folder; leave unset when it
           # opens directly in the website folder.
           server-dir: ${{ vars.FTP_SERVER_DIR || './' }}
+          port: ${{ vars.FTP_PORT || 21 }}
           protocol: ${{ vars.FTP_PROTOCOL || 'ftp' }}
           # Keep deployment resilient to slower FTP connections.
           timeout: 60000
