@@ -12,7 +12,7 @@ const CONTACT_IMAGE = "https://images.pexels.com/photos/30677719/pexels-photo-30
 const WHATSAPP_NUMBER = "263718604286";
 
 const contactItems = [
-  { Icon: MapPin, label: "Zimbabwe", value: "Based in Zimbabwe, working with clients on-site and remotely", href: null },
+  { Icon: MapPin, label: "Office", value: "3099 Zambuko Street, Majange\nMasvingo, Zimbabwe", href: null },
   { Icon: Phone, label: "Call or WhatsApp", value: "+263 71 860 4286", href: "tel:+263718604286" },
   { Icon: Mail, label: "Email", value: "support@camluk.co.zw", href: "mailto:support@camluk.co.zw" },
   { Icon: Globe, label: "Website", value: "www.camluk.co.zw", href: "https://www.camluk.co.zw" },

@@ -22,7 +22,6 @@ const comingSoon = [
   { name: "Camluk Play AI", tag: "Learning for children", body: "AI-powered games, learning and creativity for homes, schools and rural learning centres, with child safety built in." },
   { name: "Chenesa", tag: "AI email clean-up", body: "Cleans and organises Gmail, Outlook, Yahoo and company inboxes. Nothing is permanently deleted, and every run can be undone." },
   { name: "iSolveAI", tag: "For IT technicians", body: "A browser extension that turns confusing error messages into clear explanations and practical fix steps." },
-  { name: "FLYJOY", tag: "Wildlife protection", body: "Offline-first reporting for rangers: animal sightings, health records, and danger and poaching alerts with GPS and photos." },
 ];
 
 const openWhatsApp = (message) => window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");

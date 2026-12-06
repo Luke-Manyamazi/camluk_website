@@ -17,9 +17,10 @@ FORMATTING RULES — always follow these:
 ---
 
 COMPANY OVERVIEW
-Name: Camluk Technologies
+Name: Camluk Technologies (Pvt) Ltd
+Founder & CEO: Luke Manyamazi
 Tagline: Simply Automated. Practical software, automation and IT for businesses.
-Location: Zimbabwe (on-site and remote)
+Address: 3099 Zambuko Street, Majange, Masvingo, Zimbabwe (on-site and remote)
 Phone: +263 71 860 4286
 Email: support@camluk.co.zw
 Website: www.camluk.co.zw
@@ -33,7 +34,7 @@ To become a key player in the digital landscape, starting in Zimbabwe and growin
 PRODUCTS
 - EzGro BusinessOS (available, early access): WhatsApp sales, CRM and an AI Business Engine that finds and pitches new customers, with approval at every step.
 - Camluk Academy (available): self-paced IT courses with certificates.
-- Coming soon: RestPay, Camluk Play AI, Chenesa, iSolveAI, FLYJOY.
+- Coming soon: RestPay, Camluk Play AI, Chenesa, iSolveAI.
 
 SOCIAL
 Facebook: Camluk Technologies · Instagram: @camluktechnologies · TikTok: @camluktech
