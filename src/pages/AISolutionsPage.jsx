@@ -45,7 +45,7 @@ function EnquiryModal({ open, onClose, subject }) {
       );
       setDone(true);
     } catch {
-      toast.error("Failed to send. Please email info@camluk.co.za directly.");
+      toast.error("Failed to send. Please email info@camluk.co.zw directly.");
     } finally {
       setSending(false);
     }
@@ -111,7 +111,7 @@ function EnquiryModal({ open, onClose, subject }) {
                   </div>
                   <div>
                     <label className="block text-xs font-mono text-muted-foreground uppercase tracking-widest mb-2">Phone</label>
-                    <input name="phone" value={form.phone} onChange={handle} placeholder="+27 XX XXX XXXX" className={inputCls} />
+                    <input name="phone" value={form.phone} onChange={handle} placeholder="+263 7X XXX XXXX" className={inputCls} />
                   </div>
                   <div>
                     <label className="block text-xs font-mono text-muted-foreground uppercase tracking-widest mb-2">Message</label>
@@ -120,7 +120,7 @@ function EnquiryModal({ open, onClose, subject }) {
                   <button type="submit" disabled={sending} className="group w-full inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground font-bold px-6 py-4 text-sm hover:bg-primary/90 hover:gap-3 disabled:opacity-60 disabled:cursor-not-allowed transition-all">
                     {sending ? <><Loader2 className="w-4 h-4 animate-spin" /> Sending…</> : <><Send className="w-4 h-4" /> Send Enquiry</>}
                   </button>
-                  <p className="text-xs text-center text-muted-foreground font-mono">We reply within 24 hours · info@camluk.co.za</p>
+                  <p className="text-xs text-center text-muted-foreground font-mono">We reply within 24 hours · info@camluk.co.zw</p>
                 </motion.form>
               )}
             </AnimatePresence>
@@ -134,31 +134,29 @@ function EnquiryModal({ open, onClose, subject }) {
 /* ── Data ────────────────────────────────────────────────── */
 const products = [
   {
-    id: "nusite",
+    id: "ezgro",
     number: "01",
-    name: "NuSite",
-    tag: "AI Website Transformation Engine",
-    status: "Launching Q4 2026",
-    pitch: "Old code in. New site out.",
+    name: "EzGro BusinessOS",
+    tag: "WhatsApp Sales, CRM & AI Growth",
+    status: "Early Access",
+    pitch: "Sell on WhatsApp. Grow on autopilot.",
     description:
-      "Paste HTML, drop a URL, upload a ZIP, or connect a GitHub repo. NuSite uses AI to transform any outdated website into something modern, responsive and ready to deploy — in seconds, not days.",
+      "EzGro BusinessOS answers your customers on WhatsApp, keeps every lead in one CRM, and runs an AI Business Engine that finds, qualifies and pitches new customers, with your approval at every step.",
     pricing: [
-      { tier: "Starter", price: "Free",    note: "5 transforms/month" },
-      { tier: "Pro",     price: "$10/mo",  note: "50 transforms + deployment guide", highlight: true },
-      { tier: "Premium", price: "$20/mo",  note: "Unlimited + GitHub repo input" },
+      { tier: "Starter", price: "TBA", note: "Announced at launch" },
+      { tier: "Growth", price: "TBA", note: "Announced at launch", highlight: true },
+      { tier: "Scale", price: "TBA", note: "Announced at launch" },
     ],
     features: [
-      "Paste, ZIP, URL or GitHub repo input",
-      "HTML → React conversion",
-      "Static → Responsive",
-      "Dark Mode & CSS Motion",
-      "Performance & Accessibility fixes",
-      "Tailwind CSS conversion",
-      "Custom AI transform prompt",
-      "Deployment guide included",
+      "WhatsApp inbox, customers and leads",
+      "Managed automation for common questions",
+      "AI prospect research and pitches",
+      "Approval before any campaign is sent",
+      "Guided onboarding and tour",
+      "Light and dark mode",
     ],
-    ctaLabel: "Join Waitlist",
-    ctaHref: "https://nusitereimagined.netlify.app/",
+    ctaLabel: "Try the Live Demo",
+    ctaHref: "https://camluk-whatsapp-commerce-web.onrender.com/demo",
     ctaExternal: true,
   },
   {
@@ -311,7 +309,7 @@ export default function AISolutionsPage() {
           </motion.h1>
 
           <motion.p {...fadeUp(0.12)} className="text-xl text-muted-foreground max-w-xl leading-relaxed mb-10">
-            AI products, industry solutions and automation services — built by a Cape Town team for real business problems.
+            AI products, industry solutions and automation services — built by the Camluk team for real business problems.
           </motion.p>
 
           <motion.div {...fadeUp(0.16)} className="flex flex-wrap gap-4">
@@ -515,7 +513,7 @@ export default function AISolutionsPage() {
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </button>
               <a
-                href={`https://wa.me/27621071140?text=${encodeURIComponent("Hi! I'm interested in AI automation services.")}`}
+                href={`https://wa.me/263718604286?text=${encodeURIComponent("Hi! I'm interested in AI automation services.")}`}
                 target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 border-2 border-primary-foreground/40 text-primary-foreground font-semibold px-10 py-5 text-base hover:border-primary-foreground hover:bg-primary-foreground/10 transition-all w-full sm:w-auto justify-center"
               >

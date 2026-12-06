@@ -4,7 +4,7 @@ import Footer from "@/components/landing/Footer";
 import teamImg from "@/assets/team.webp";
 import { BookOpen, Clock, BarChart2, GraduationCap, ArrowRight, CheckCircle2, ExternalLink } from "lucide-react";
 
-const ACADEMY_URL = "https://academy.camluk.co.za/";
+const ACADEMY_URL = "https://academy.camluk.co.zw/";
 
 const shortCourses = [
   {

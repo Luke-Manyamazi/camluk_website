@@ -5,13 +5,15 @@ import Navbar from "../components/landing/Navbar";
 import HeroSection from "../components/landing/HeroSection";
 import AboutSection from "../components/landing/AboutSection";
 import ServicesSection from "../components/landing/ServicesSection";
+import ProductsSection from "../components/landing/ProductsSection";
+import SocialLinks from "../components/ui/SocialLinks";
 import ProcessSection from "../components/landing/ProcessSection";
 import ClientsSection from "../components/landing/ClientsSection";
 import WhyChooseSection from "../components/landing/WhyChooseSection";
 import ContactSection from "../components/landing/ContactSection";
 
-const SECTIONS = ["home", "services", "process", "about", "clients", "why-us", "contact"];
-const SECTION_LABELS = { home: "Home", services: "Services", process: "How We Work", about: "About", clients: "Who We Serve", "why-us": "Why Camluk", contact: "Contact" };
+const SECTIONS = ["home", "services", "products", "process", "about", "clients", "why-us", "contact"];
+const SECTION_LABELS = { home: "Home", services: "Services", products: "Products", process: "How We Work", about: "About", clients: "Who We Serve", "why-us": "Why Camluk", contact: "Contact" };
 
 const sectionVariants = {
   enter: (direction) => ({ y: direction > 0 ? "100%" : "-100%", opacity: 0 }),
@@ -55,6 +57,7 @@ export default function Home() {
     switch (sectionId) {
       case "home": return <HeroSection onNavigate={handleNavigate} nextSection={nextSection} />;
       case "services": return <ServicesSection onNavigate={handleNavigate} nextSection={nextSection} />;
+      case "products": return <ProductsSection onNavigate={handleNavigate} nextSection={nextSection} />;
       case "process": return <ProcessSection onNavigate={handleNavigate} nextSection={nextSection} />;
       case "about": return <AboutSection onNavigate={handleNavigate} nextSection={nextSection} />;
       case "clients": return <ClientsSection onNavigate={handleNavigate} nextSection={nextSection} />;
@@ -92,7 +95,9 @@ export default function Home() {
         <div className="max-w-7xl mx-auto flex items-center justify-center gap-3 text-[10px] sm:text-xs text-muted-foreground">
           <span>© 2026 Camluk Technologies. All rights reserved.</span>
           <span className="text-border">|</span>
-          <a href="mailto:support@camluk.co.za" className="hover:text-foreground transition-colors">support@camluk.co.za</a>
+          <a href="mailto:support@camluk.co.zw" className="hover:text-foreground transition-colors">support@camluk.co.zw</a>
+          <span className="text-border hidden sm:inline">|</span>
+          <SocialLinks size={24} className="hidden sm:flex" />
         </div>
       </div>
 

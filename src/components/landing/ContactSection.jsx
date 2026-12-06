@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { MapPin, Mail, Globe, ArrowUpRight, Loader2, Send, MessageCircle } from "lucide-react";
+import { MapPin, Mail, Globe, ArrowUpRight, Loader2, Send, MessageCircle, Phone } from "lucide-react";
+import SocialLinks from "../ui/SocialLinks";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -11,10 +12,10 @@ const CONTACT_IMAGE = "https://images.pexels.com/photos/30677719/pexels-photo-30
 const WHATSAPP_NUMBER = "263718604286";
 
 const contactItems = [
-  { Icon: MapPin, label: "Zimbabwe", value: "Serving businesses across Zimbabwe", href: null },
-  { Icon: MapPin, label: "South Africa", value: "Serving businesses across South Africa", href: null },
-  { Icon: Mail, label: "Email", value: "support@camluk.co.za", href: "mailto:support@camluk.co.za" },
-  { Icon: Globe, label: "Website", value: "www.camluk.co.za", href: "https://www.camluk.co.za" },
+  { Icon: MapPin, label: "Office", value: "3099 Zambuko Street, Majange\nMasvingo, Zimbabwe", href: null },
+  { Icon: Phone, label: "Call or WhatsApp", value: "+263 71 860 4286", href: "tel:+263718604286" },
+  { Icon: Mail, label: "Email", value: "support@camluk.co.zw", href: "mailto:support@camluk.co.zw" },
+  { Icon: Globe, label: "Website", value: "www.camluk.co.zw", href: "https://www.camluk.co.zw" },
 ];
 
 const schema = z.object({
@@ -69,7 +70,7 @@ export default function ContactSection() {
               <p className="mt-5 text-sm sm:text-base text-muted-foreground max-w-lg leading-relaxed">Business software, WhatsApp Commerce, automation, websites, cloud, or dependable IT support — start with a conversation.</p>
             </div>
           </div>
-          <div className="absolute bottom-0 right-0 bg-primary px-5 py-3"><p className="text-xs font-mono font-semibold text-primary-foreground uppercase tracking-widest">Zimbabwe • South Africa • Remote</p></div>
+          <div className="absolute bottom-0 right-0 bg-primary px-5 py-3"><p className="text-xs font-mono font-semibold text-primary-foreground uppercase tracking-widest">Zimbabwe • On-site • Remote</p></div>
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16">
@@ -83,7 +84,11 @@ export default function ContactSection() {
             </div>
             <div className="mt-8 rounded-none border border-border/60 bg-card/20 p-5">
               <p className="text-xs font-mono text-muted-foreground uppercase tracking-widest mb-2">One team. One contact point.</p>
-              <p className="text-sm text-foreground leading-relaxed">Camluk serves Zimbabwe, South Africa, the wider Southern African market, and remote clients through one shared contact channel.</p>
+              <p className="text-sm text-foreground leading-relaxed">Camluk Technologies is based in Zimbabwe and works with clients on-site and remotely through one shared contact channel.</p>
+            </div>
+            <div className="mt-6">
+              <p className="text-xs font-mono text-muted-foreground uppercase tracking-widest mb-3">Follow Camluk</p>
+              <SocialLinks showHandles className="gap-x-5 gap-y-3" />
             </div>
           </motion.div>
 

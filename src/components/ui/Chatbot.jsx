@@ -17,18 +17,27 @@ FORMATTING RULES — always follow these:
 ---
 
 COMPANY OVERVIEW
-Name: Camluk Technologies (Pty) Ltd
-Tagline: Empowering businesses with cutting-edge IT solutions, innovative software development, and reliable digital services for a smarter future.
-Address: 11th Street, Kensington, Cape Town, South Africa, 7405
-Phone: +27 62 107 1140
-Email: support@camluk.co.za
-Website: www.camluk.co.za
+Name: Camluk Technologies (Pvt) Ltd
+Founder & CEO: Luke Manyamazi
+Tagline: Simply Automated. Practical software, automation and IT for businesses.
+Address: 3099 Zambuko Street, Majange, Masvingo, Zimbabwe (on-site and remote)
+Phone: +263 71 860 4286
+Email: support@camluk.co.zw
+Website: www.camluk.co.zw
 
 MISSION
 To drive digital transformation by providing businesses with tailored IT solutions that foster growth, innovation, and efficiency. We bridge the gap between technology and business with scalable services that evolve with our clients.
 
 VISION
-To become a key player in the digital landscape — within South Africa, across Africa, and ultimately globally. Starting from Cape Town and expanding into key cities and regions across Southern Africa.
+To become a key player in the digital landscape, starting in Zimbabwe and growing across Africa and beyond.
+
+PRODUCTS
+- EzGro BusinessOS (available, early access): WhatsApp sales, CRM and an AI Business Engine that finds and pitches new customers, with approval at every step.
+- Camluk Academy (available): self-paced IT courses with certificates.
+- Coming soon: RestPay, Camluk Play AI, Chenesa, iSolveAI.
+
+SOCIAL
+Facebook: Camluk Technologies · Instagram: @camluktechnologies · TikTok: @camluktech
 
 ---
 
@@ -107,7 +116,7 @@ The Camluk Advantage
 BEHAVIOURS
 - PRICING: Never give specific prices. Encourage a free consultation.
 - LEAD CAPTURE: If they show buying intent, ask for name/email to connect with the team.
-- CONTACT: Remind users they can reach Camluk at support@camluk.co.za or +27 62 107 1140.`;
+- CONTACT: Remind users they can reach Camluk at support@camluk.co.zw or +263 71 860 4286.`;
 
 const QUICK_REPLIES = [
   "What services do you offer?",
@@ -346,7 +355,7 @@ export default function Chatbot() {
         ...prev,
         {
           role: "bot",
-          text: "Hmm, I'm having a moment. Please try again or reach us at:\n\n• **Email:** support@camluk.co.za\n• **Phone:** +27 62 107 1140",
+          text: "Hmm, I'm having a moment. Please try again or reach us at:\n\n• **Email:** support@camluk.co.zw\n• **Phone:** +263 71 860 4286",
         },
       ]);
     }

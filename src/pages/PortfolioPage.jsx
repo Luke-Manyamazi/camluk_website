@@ -159,7 +159,7 @@ export default function PortfolioPage() {
           Interested in partnering with Camluk or learning more?
         </p>
         <a
-          href="mailto:info@camluk.co.za"
+          href="mailto:info@camluk.co.zw"
           aria-label="Contact Camluk Technologies via email"
           className="inline-block bg-primary text-primary-foreground hover:bg-primary/90 px-8 py-3 rounded-xl font-semibold transition"
         >
