@@ -10,7 +10,7 @@ The marketing website and online academy for **Camluk Technologies**, an IT serv
 **Main site**
 - Landing page with hero, about, stats, services, process, clients, testimonials, and contact sections
 - Portfolio page and a dedicated AI Solutions page
-- An AI-powered chat widget (`src/components/ui/Chatbot.jsx`) that talks to Claude through a PHP proxy (`chat-proxy.php`, deployed separately on the production host) to keep the API key off the client
+- An AI-powered chat widget (`src/components/ui/Chatbot.jsx`) that talks to Claude through a PHP proxy (`public/chat-proxy.php`, deployed with the site) to keep the API key off the client
 - Floating WhatsApp contact button
 - Contact form powered by EmailJS
 - Course enrolment landing/entry page for the Academy
@@ -102,4 +102,18 @@ Put these in a local `.env` file (already git-ignored) for development.
 
 ## Deployment
 
-Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the main site and deploys the `dist/` folder to the production server over FTP (cPanel hosting). Server details come from the `FTP_HOST`, `FTP_USERNAME` and `FTP_PASSWORD` repository secrets; the optional `FTP_SERVER_DIR` repository variable sets the target folder (for example `public_html/`). The `chat-proxy.php` file used by the AI chatbot is excluded from the automated sync and lives on the server independently.
+Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the main site and deploys the `dist/` folder to the production server over FTP (cPanel hosting). Server details come from the `FTP_HOST`, `FTP_USERNAME` and `FTP_PASSWORD` repository secrets; the optional `FTP_SERVER_DIR` repository variable sets the target folder (for example `public_html/`).
+
+### AI chat proxy
+
+`public/chat-proxy.php` is deployed with the site and calls the Claude API server-side. It holds no secrets: the API key lives in `camluk-config.php` in the hosting account's **home folder** (the folder that contains `public_html`, so it is never served to visitors):
+
+```php
+<?php
+return [
+  'anthropic_api_key' => 'sk-ant-...',
+  // 'model' => 'claude-haiku-5-5',
+];
+```
+
+The proxy only answers same-site requests, trims long conversations and messages, caps reply length, and rate-limits each visitor to 20 messages per 10 minutes.

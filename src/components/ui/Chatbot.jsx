@@ -297,7 +297,7 @@ export default function Chatbot() {
   }, [isOpen]);
 
   const callClaude = async (userMessage, history) => {
-    // UPDATED: Now calls your Afrihost PHP proxy to bypass CORS and hide API key
+    // Calls public/chat-proxy.php on our own server, which holds the API key
     const currentHistory = [...history, { role: "user", content: userMessage }];
 
     const res = await fetch("./chat-proxy.php", {

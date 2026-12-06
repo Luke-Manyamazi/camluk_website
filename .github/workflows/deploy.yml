@@ -52,5 +52,3 @@ jobs:
           # Keep deployment resilient to slower FTP connections.
           timeout: 60000
           state-name: .ftp-deploy-sync-state.json
-          exclude: |
-            **/chat-proxy.php
