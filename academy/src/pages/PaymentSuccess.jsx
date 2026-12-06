@@ -67,7 +67,7 @@ export default function PaymentSuccess() {
         <h2 className="text-xl font-bold">Something went wrong</h2>
         <p className="text-muted-foreground text-sm max-w-sm">
           Your payment may have gone through but we couldn't activate your course. Please contact{' '}
-          <a href="mailto:info@camluk.co.za" className="text-primary underline">info@camluk.co.za</a>{' '}
+          <a href="mailto:info@camluk.co.zw" className="text-primary underline">info@camluk.co.zw</a>{' '}
           with your payment reference.
         </p>
         <Link to="/courses" className="text-primary hover:underline text-sm">Back to courses</Link>

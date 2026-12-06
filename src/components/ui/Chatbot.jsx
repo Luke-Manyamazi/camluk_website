@@ -21,7 +21,7 @@ Name: Camluk Technologies (Pty) Ltd
 Tagline: Empowering businesses with cutting-edge IT solutions, innovative software development, and reliable digital services for a smarter future.
 Address: 11th Street, Kensington, Cape Town, South Africa, 7405
 Phone: +27 62 107 1140
-Email: support@camluk.co.za
+Email: support@camluk.co.zw
 Website: www.camluk.co.za
 
 MISSION
@@ -107,7 +107,7 @@ The Camluk Advantage
 BEHAVIOURS
 - PRICING: Never give specific prices. Encourage a free consultation.
 - LEAD CAPTURE: If they show buying intent, ask for name/email to connect with the team.
-- CONTACT: Remind users they can reach Camluk at support@camluk.co.za or +27 62 107 1140.`;
+- CONTACT: Remind users they can reach Camluk at support@camluk.co.zw or +27 62 107 1140.`;
 
 const QUICK_REPLIES = [
   "What services do you offer?",
@@ -346,7 +346,7 @@ export default function Chatbot() {
         ...prev,
         {
           role: "bot",
-          text: "Hmm, I'm having a moment. Please try again or reach us at:\n\n• **Email:** support@camluk.co.za\n• **Phone:** +27 62 107 1140",
+          text: "Hmm, I'm having a moment. Please try again or reach us at:\n\n• **Email:** support@camluk.co.zw\n• **Phone:** +27 62 107 1140",
         },
       ]);
     }

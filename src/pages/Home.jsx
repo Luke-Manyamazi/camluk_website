@@ -92,7 +92,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto flex items-center justify-center gap-3 text-[10px] sm:text-xs text-muted-foreground">
           <span>© 2026 Camluk Technologies. All rights reserved.</span>
           <span className="text-border">|</span>
-          <a href="mailto:support@camluk.co.za" className="hover:text-foreground transition-colors">support@camluk.co.za</a>
+          <a href="mailto:support@camluk.co.zw" className="hover:text-foreground transition-colors">support@camluk.co.zw</a>
         </div>
       </div>
 

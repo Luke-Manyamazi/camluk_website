@@ -396,7 +396,7 @@ export default function AcademyPage() {
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </button>
               <a
-                href="mailto:info@camluk.co.za?subject=Academy Enquiry"
+                href="mailto:info@camluk.co.zw?subject=Academy Enquiry"
                 className="inline-flex items-center gap-2 border-2 border-primary-foreground/40 text-primary-foreground font-semibold px-10 py-5 text-base hover:border-primary-foreground hover:bg-primary-foreground/10 transition-all w-full sm:w-auto justify-center"
               >
                 Email a Question

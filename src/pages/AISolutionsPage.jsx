@@ -45,7 +45,7 @@ function EnquiryModal({ open, onClose, subject }) {
       );
       setDone(true);
     } catch {
-      toast.error("Failed to send. Please email info@camluk.co.za directly.");
+      toast.error("Failed to send. Please email info@camluk.co.zw directly.");
     } finally {
       setSending(false);
     }
@@ -120,7 +120,7 @@ function EnquiryModal({ open, onClose, subject }) {
                   <button type="submit" disabled={sending} className="group w-full inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground font-bold px-6 py-4 text-sm hover:bg-primary/90 hover:gap-3 disabled:opacity-60 disabled:cursor-not-allowed transition-all">
                     {sending ? <><Loader2 className="w-4 h-4 animate-spin" /> Sending…</> : <><Send className="w-4 h-4" /> Send Enquiry</>}
                   </button>
-                  <p className="text-xs text-center text-muted-foreground font-mono">We reply within 24 hours · info@camluk.co.za</p>
+                  <p className="text-xs text-center text-muted-foreground font-mono">We reply within 24 hours · info@camluk.co.zw</p>
                 </motion.form>
               )}
             </AnimatePresence>
