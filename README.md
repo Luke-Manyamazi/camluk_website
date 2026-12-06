@@ -54,6 +54,18 @@ The marketing website and online academy for **Camluk Technologies**, an IT serv
 └── .github/workflows/deploy.yml  # FTP deploy to cPanel hosting on push to main
 ```
 
+### Academy lessons and downloads
+
+Lessons are text-first until videos are recorded: each lesson's notes live in `academy/src/data/courses.js` (`content`), and adding a YouTube/Vimeo link to a lesson's `videoUrl` shows the video above the notes.
+
+Every lesson has a PDF of its notes, and every course has a workbook plus practice files (cheat sheets, a Word letter, an Excel workbook, a starter website). These are generated into `academy/public/resources/` — rebuild them after editing course content:
+
+```bash
+cd academy
+pip install reportlab python-docx openpyxl   # once
+npm run resources
+```
+
 ## Getting started
 
 Requires Node.js and npm. The two apps are independent — install and run each separately.

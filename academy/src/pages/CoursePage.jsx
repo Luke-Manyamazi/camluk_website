@@ -6,7 +6,11 @@ import Navbar from '@/components/Navbar';
 import ProgressBar from '@/components/ProgressBar';
 import PaymentModal from '@/components/PaymentModal';
 import VideoEmbed from '@/components/VideoEmbed';
-import { ChevronDown, ChevronRight, CheckCircle2, Circle, PlayCircle, FileQuestion, Award, ArrowLeft, Lock } from 'lucide-react';
+import LessonContent from '@/components/LessonContent';
+import { getCourseResources, getLessonNotes } from '@/data/resources';
+import { ChevronDown, ChevronRight, ChevronLeft, CheckCircle2, Circle, PlayCircle, FileQuestion, Award, ArrowLeft, Lock, BookOpen, Download, FileText, FileSpreadsheet, FileArchive, Video } from 'lucide-react';
+
+const FILE_ICONS = { PDF: FileText, XLSX: FileSpreadsheet, DOCX: FileText, ZIP: FileArchive };
 
 export default function CoursePage() {
   const { courseId } = useParams();
@@ -35,6 +39,21 @@ export default function CoursePage() {
   }
 
   const currentLesson = activeLesson ?? course.modules[0]?.lessons[0] ?? null;
+  const allLessons = course.modules.flatMap((m) => m.lessons);
+  const lessonIndex = allLessons.findIndex((l) => l.id === currentLesson?.id);
+  const prevLesson = allLessons[lessonIndex - 1];
+  const nextLesson = allLessons[lessonIndex + 1];
+  const currentModule = course.modules.find((m) => m.lessons.some((l) => l.id === currentLesson?.id));
+  const notes = currentLesson ? getLessonNotes(courseId, currentLesson.id) : null;
+  const resources = getCourseResources(courseId);
+
+  function goTo(lesson) {
+    if (!lesson) return;
+    setActiveLesson(lesson);
+    const mIdx = course.modules.findIndex((m) => m.lessons.some((l) => l.id === lesson.id));
+    setOpenModules((p) => ({ ...p, [mIdx]: true }));
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
 
   async function handleCompleteLesson() {
     if (!currentLesson || !isPaid) return;
@@ -110,7 +129,7 @@ export default function CoursePage() {
                       return (
                         <button
                           key={lesson.id}
-                          onClick={() => isPaid && setActiveLesson(lesson)}
+                          onClick={() => isPaid && goTo(lesson)}
                           className={`w-full flex items-center gap-2 px-3 py-2 rounded-lg text-sm text-left transition-colors ${
                             !isPaid
                               ? 'text-muted-foreground/50 cursor-default'
@@ -162,7 +181,7 @@ export default function CoursePage() {
                   <span className="text-xs text-muted-foreground">Once-off · Lifetime access</span>
                 </div>
                 <ul className="text-sm text-muted-foreground space-y-1 text-left">
-                  {[`${totalLessons} lessons across ${course.modules.length} modules`, `Module quizzes & progress tracking`, `Certificate of completion`].map((i) => (
+                  {[`${totalLessons} lessons across ${course.modules.length} modules`, `Downloadable notes, workbook & practice files`, `Module quizzes & progress tracking`, `Certificate of completion`].map((i) => (
                     <li key={i} className="flex items-center gap-2">
                       <CheckCircle2 size={14} className="text-green-400" /> {i}
                     </li>
@@ -176,42 +195,125 @@ export default function CoursePage() {
                 </button>
               </div>
             ) : currentLesson ? (
-              <div className="glass-card rounded-xl p-6">
-                <div className="flex items-start justify-between gap-4 mb-6">
-                  <div>
-                    <div className="flex items-center gap-2 text-xs text-muted-foreground mb-1">
-                      <PlayCircle size={13} className="text-primary" /> Lesson
-                    </div>
-                    <h2 className="text-xl font-bold">{currentLesson.title}</h2>
-                  </div>
-                  <button
-                    onClick={handleCompleteLesson}
-                    disabled={completed.includes(currentLesson.id)}
-                    className={`shrink-0 flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
-                      completed.includes(currentLesson.id)
-                        ? 'text-green-400 bg-green-400/10 cursor-default'
-                        : 'bg-primary text-primary-foreground hover:bg-primary/90'
-                    }`}
+              <div className="flex flex-col gap-6">
+                {/* Lesson picker for small screens (the sidebar is desktop-only) */}
+                <label className="lg:hidden">
+                  <span className="sr-only">Choose a lesson</span>
+                  <select
+                    value={currentLesson.id}
+                    onChange={(e) => goTo(allLessons.find((l) => l.id === e.target.value))}
+                    className="w-full rounded-lg border border-border bg-secondary px-3 py-2.5 text-sm"
                   >
-                    <CheckCircle2 size={15} />
-                    {completed.includes(currentLesson.id) ? 'Completed' : 'Mark complete'}
-                  </button>
-                </div>
-                {'videoUrl' in currentLesson && <VideoEmbed url={currentLesson.videoUrl} />}
+                    {course.modules.map((m, mi) => (
+                      <optgroup key={m.id} label={`Module ${mi + 1}: ${m.title}`}>
+                        {m.lessons.map((l) => (
+                          <option key={l.id} value={l.id}>{completed.includes(l.id) ? '✓ ' : ''}{l.title}</option>
+                        ))}
+                      </optgroup>
+                    ))}
+                  </select>
+                </label>
 
-                {currentLesson.content && (
-                  <>
-                    {currentLesson.videoUrl && (
-                      <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-3">
-                        Notes &amp; Transcript
-                      </p>
-                    )}
-                    <div className="text-sm text-muted-foreground leading-relaxed space-y-4">
-                      {currentLesson.content.split('\n\n').map((para, i) => (
-                        <p key={i}>{para}</p>
-                      ))}
+                <article className="glass-card rounded-xl p-6 md:p-8">
+                  <div className="flex flex-wrap items-start justify-between gap-4 mb-6">
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-2 text-xs text-muted-foreground mb-1">
+                        {currentLesson.videoUrl ? <PlayCircle size={13} className="text-primary" /> : <BookOpen size={13} className="text-primary" />}
+                        {currentModule?.title} · Lesson {lessonIndex + 1} of {allLessons.length}
+                        {currentLesson.duration && <> · {currentLesson.duration}</>}
+                      </div>
+                      <h2 className="text-2xl font-bold">{currentLesson.title}</h2>
                     </div>
-                  </>
+                    <div className="flex shrink-0 gap-2">
+                      {notes && (
+                        <a
+                          href={notes.href}
+                          download
+                          className="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium border border-border hover:bg-secondary transition-colors"
+                          title={`Download these notes as a PDF (${notes.size})`}
+                        >
+                          <Download size={15} /> Notes PDF
+                        </a>
+                      )}
+                      <button
+                        onClick={handleCompleteLesson}
+                        disabled={completed.includes(currentLesson.id)}
+                        className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
+                          completed.includes(currentLesson.id)
+                            ? 'text-green-400 bg-green-400/10 cursor-default'
+                            : 'bg-primary text-primary-foreground hover:bg-primary/90'
+                        }`}
+                      >
+                        <CheckCircle2 size={15} />
+                        {completed.includes(currentLesson.id) ? 'Completed' : 'Mark complete'}
+                      </button>
+                    </div>
+                  </div>
+
+                  {currentLesson.videoUrl ? (
+                    <VideoEmbed url={currentLesson.videoUrl} />
+                  ) : (
+                    <div className="mb-6 flex items-center gap-2 rounded-lg border border-border bg-secondary/40 px-3 py-2 text-xs text-muted-foreground">
+                      <Video size={14} className="shrink-0" />
+                      A video for this lesson is on its way. Everything you need is in the notes below.
+                    </div>
+                  )}
+
+                  {currentLesson.content && (
+                    <>
+                      {currentLesson.videoUrl && (
+                        <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-3">
+                          Notes &amp; Transcript
+                        </p>
+                      )}
+                      <LessonContent text={currentLesson.content} />
+                    </>
+                  )}
+
+                  <div className="mt-10 flex items-center justify-between gap-3 border-t border-border pt-6">
+                    {prevLesson ? (
+                      <button onClick={() => goTo(prevLesson)} className="flex min-w-0 items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors">
+                        <ChevronLeft size={16} className="shrink-0" /> <span className="truncate">{prevLesson.title}</span>
+                      </button>
+                    ) : <span />}
+                    {nextLesson ? (
+                      <button
+                        onClick={async () => { if (!completed.includes(currentLesson.id)) await handleCompleteLesson(); goTo(nextLesson); }}
+                        className="flex min-w-0 items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition-colors"
+                      >
+                        <span className="truncate">Next: {nextLesson.title}</span> <ChevronRight size={16} className="shrink-0" />
+                      </button>
+                    ) : currentModule?.quiz ? (
+                      <Link to={`/courses/${courseId}/quiz/${currentModule.id}`} className="flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground hover:bg-primary/90">
+                        Take the module quiz <ChevronRight size={16} />
+                      </Link>
+                    ) : <span />}
+                  </div>
+                </article>
+
+                {resources.length > 0 && (
+                  <section className="glass-card rounded-xl p-6 md:p-8">
+                    <h3 className="font-bold">Course resources</h3>
+                    <p className="mt-1 text-sm text-muted-foreground">Download, print and keep. Practice files open in Word, Excel or your code editor.</p>
+                    <ul className="mt-5 divide-y divide-border">
+                      {resources.map((r) => {
+                        const Icon = FILE_ICONS[r.type] ?? FileText;
+                        return (
+                          <li key={r.href}>
+                            <a href={r.href} download className="group flex items-center gap-4 py-3.5">
+                              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary"><Icon size={18} /></span>
+                              <span className="min-w-0 flex-1">
+                                <span className="block text-sm font-semibold group-hover:text-primary transition-colors">{r.title}</span>
+                                <span className="block text-xs text-muted-foreground">{r.description}</span>
+                              </span>
+                              <span className="hidden shrink-0 text-xs text-muted-foreground sm:block">{r.type} · {r.size}</span>
+                              <Download size={16} className="shrink-0 text-muted-foreground group-hover:text-primary transition-colors" />
+                            </a>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </section>
                 )}
               </div>
             ) : (

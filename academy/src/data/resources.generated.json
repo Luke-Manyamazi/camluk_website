@@ -1,0 +1,249 @@
+{
+  "intro-to-computers": {
+    "lessons": {
+      "itc-m1-l1": {
+        "href": "/resources/intro-to-computers/lessons/itc-m1-l1.pdf",
+        "size": "44 KB"
+      },
+      "itc-m1-l2": {
+        "href": "/resources/intro-to-computers/lessons/itc-m1-l2.pdf",
+        "size": "44 KB"
+      },
+      "itc-m1-l3": {
+        "href": "/resources/intro-to-computers/lessons/itc-m1-l3.pdf",
+        "size": "44 KB"
+      },
+      "itc-m2-l1": {
+        "href": "/resources/intro-to-computers/lessons/itc-m2-l1.pdf",
+        "size": "44 KB"
+      },
+      "itc-m2-l2": {
+        "href": "/resources/intro-to-computers/lessons/itc-m2-l2.pdf",
+        "size": "44 KB"
+      },
+      "itc-m2-l3": {
+        "href": "/resources/intro-to-computers/lessons/itc-m2-l3.pdf",
+        "size": "44 KB"
+      },
+      "itc-m3-l1": {
+        "href": "/resources/intro-to-computers/lessons/itc-m3-l1.pdf",
+        "size": "44 KB"
+      },
+      "itc-m3-l2": {
+        "href": "/resources/intro-to-computers/lessons/itc-m3-l2.pdf",
+        "size": "44 KB"
+      },
+      "itc-m3-l3": {
+        "href": "/resources/intro-to-computers/lessons/itc-m3-l3.pdf",
+        "size": "44 KB"
+      }
+    },
+    "course": [
+      {
+        "title": "Course workbook",
+        "description": "Every lesson in one PDF, with review questions for each module.",
+        "href": "/resources/intro-to-computers/intro-to-computers-workbook.pdf",
+        "type": "PDF",
+        "size": "62 KB"
+      },
+      {
+        "title": "Computer Basics cheat sheet",
+        "description": "Operations, storage units, shortcuts and safety tips on one page.",
+        "href": "/resources/intro-to-computers/computer-basics-cheat-sheet.pdf",
+        "type": "PDF",
+        "size": "44 KB"
+      },
+      {
+        "title": "Practice worksheet",
+        "description": "Hands-on activities to do on your own computer.",
+        "href": "/resources/intro-to-computers/practice-worksheet.pdf",
+        "type": "PDF",
+        "size": "44 KB"
+      }
+    ]
+  },
+  "ms-office-basics": {
+    "lessons": {
+      "mso-m1-l1": {
+        "href": "/resources/ms-office-basics/lessons/mso-m1-l1.pdf",
+        "size": "44 KB"
+      },
+      "mso-m1-l2": {
+        "href": "/resources/ms-office-basics/lessons/mso-m1-l2.pdf",
+        "size": "44 KB"
+      },
+      "mso-m1-l3": {
+        "href": "/resources/ms-office-basics/lessons/mso-m1-l3.pdf",
+        "size": "44 KB"
+      },
+      "mso-m2-l1": {
+        "href": "/resources/ms-office-basics/lessons/mso-m2-l1.pdf",
+        "size": "44 KB"
+      },
+      "mso-m2-l2": {
+        "href": "/resources/ms-office-basics/lessons/mso-m2-l2.pdf",
+        "size": "44 KB"
+      },
+      "mso-m2-l3": {
+        "href": "/resources/ms-office-basics/lessons/mso-m2-l3.pdf",
+        "size": "44 KB"
+      },
+      "mso-m3-l1": {
+        "href": "/resources/ms-office-basics/lessons/mso-m3-l1.pdf",
+        "size": "44 KB"
+      },
+      "mso-m3-l2": {
+        "href": "/resources/ms-office-basics/lessons/mso-m3-l2.pdf",
+        "size": "44 KB"
+      }
+    },
+    "course": [
+      {
+        "title": "Course workbook",
+        "description": "Every lesson in one PDF, with review questions for each module.",
+        "href": "/resources/ms-office-basics/ms-office-basics-workbook.pdf",
+        "type": "PDF",
+        "size": "62 KB"
+      },
+      {
+        "title": "Office shortcuts cheat sheet",
+        "description": "The most useful shortcuts for Word, Excel and PowerPoint.",
+        "href": "/resources/ms-office-basics/office-shortcuts-cheat-sheet.pdf",
+        "type": "PDF",
+        "size": "44 KB"
+      },
+      {
+        "title": "Word practice letter",
+        "description": "An unformatted letter to practise formatting, lists and tables.",
+        "href": "/resources/ms-office-basics/word-practice-letter.docx",
+        "type": "DOCX",
+        "size": "36 KB"
+      },
+      {
+        "title": "Excel practice workbook",
+        "description": "Monthly sales data to practise SUM, AVERAGE, MAX and charts.",
+        "href": "/resources/ms-office-basics/excel-practice-sales.xlsx",
+        "type": "XLSX",
+        "size": "5 KB"
+      }
+    ]
+  },
+  "pc-repairs-basics": {
+    "lessons": {
+      "pcr-m1-l1": {
+        "href": "/resources/pc-repairs-basics/lessons/pcr-m1-l1.pdf",
+        "size": "44 KB"
+      },
+      "pcr-m1-l2": {
+        "href": "/resources/pc-repairs-basics/lessons/pcr-m1-l2.pdf",
+        "size": "44 KB"
+      },
+      "pcr-m2-l1": {
+        "href": "/resources/pc-repairs-basics/lessons/pcr-m2-l1.pdf",
+        "size": "45 KB"
+      },
+      "pcr-m2-l2": {
+        "href": "/resources/pc-repairs-basics/lessons/pcr-m2-l2.pdf",
+        "size": "45 KB"
+      },
+      "pcr-m2-l3": {
+        "href": "/resources/pc-repairs-basics/lessons/pcr-m2-l3.pdf",
+        "size": "44 KB"
+      }
+    },
+    "course": [
+      {
+        "title": "Course workbook",
+        "description": "Every lesson in one PDF, with review questions for each module.",
+        "href": "/resources/pc-repairs-basics/pc-repairs-basics-workbook.pdf",
+        "type": "PDF",
+        "size": "57 KB"
+      },
+      {
+        "title": "Workshop safety checklist",
+        "description": "ESD and safety steps to follow before opening a PC.",
+        "href": "/resources/pc-repairs-basics/workshop-safety-checklist.pdf",
+        "type": "PDF",
+        "size": "44 KB"
+      },
+      {
+        "title": "Troubleshooting checklist",
+        "description": "Step-by-step checks for common faults, with a job record.",
+        "href": "/resources/pc-repairs-basics/troubleshooting-checklist.pdf",
+        "type": "PDF",
+        "size": "44 KB"
+      }
+    ]
+  },
+  "intro-to-webdev": {
+    "lessons": {
+      "wd-m1-l1": {
+        "href": "/resources/intro-to-webdev/lessons/wd-m1-l1.pdf",
+        "size": "44 KB"
+      },
+      "wd-m1-l2": {
+        "href": "/resources/intro-to-webdev/lessons/wd-m1-l2.pdf",
+        "size": "63 KB"
+      },
+      "wd-m1-l3": {
+        "href": "/resources/intro-to-webdev/lessons/wd-m1-l3.pdf",
+        "size": "63 KB"
+      },
+      "wd-m2-l1": {
+        "href": "/resources/intro-to-webdev/lessons/wd-m2-l1.pdf",
+        "size": "63 KB"
+      },
+      "wd-m2-l2": {
+        "href": "/resources/intro-to-webdev/lessons/wd-m2-l2.pdf",
+        "size": "64 KB"
+      },
+      "wd-m2-l3": {
+        "href": "/resources/intro-to-webdev/lessons/wd-m2-l3.pdf",
+        "size": "64 KB"
+      },
+      "wd-m3-l1": {
+        "href": "/resources/intro-to-webdev/lessons/wd-m3-l1.pdf",
+        "size": "63 KB"
+      },
+      "wd-m3-l2": {
+        "href": "/resources/intro-to-webdev/lessons/wd-m3-l2.pdf",
+        "size": "64 KB"
+      },
+      "wd-m3-l3": {
+        "href": "/resources/intro-to-webdev/lessons/wd-m3-l3.pdf",
+        "size": "64 KB"
+      },
+      "wd-m4-l1": {
+        "href": "/resources/intro-to-webdev/lessons/wd-m4-l1.pdf",
+        "size": "63 KB"
+      },
+      "wd-m4-l2": {
+        "href": "/resources/intro-to-webdev/lessons/wd-m4-l2.pdf",
+        "size": "64 KB"
+      }
+    },
+    "course": [
+      {
+        "title": "Course workbook",
+        "description": "Every lesson in one PDF, with review questions for each module.",
+        "href": "/resources/intro-to-webdev/intro-to-webdev-workbook.pdf",
+        "type": "PDF",
+        "size": "92 KB"
+      },
+      {
+        "title": "HTML, CSS & JS cheat sheet",
+        "description": "Tags, selectors and JavaScript basics on one page.",
+        "href": "/resources/intro-to-webdev/html-css-js-cheat-sheet.pdf",
+        "type": "PDF",
+        "size": "63 KB"
+      },
+      {
+        "title": "Starter website project",
+        "description": "A ready-made website with seven tasks to complete as you learn.",
+        "href": "/resources/intro-to-webdev/starter-website.zip",
+        "type": "ZIP",
+        "size": "2 KB"
+      }
+    ]
+  }
+}
