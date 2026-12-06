@@ -19,7 +19,7 @@ const courses = [
 
 const modes = [
   { value: "online",     label: "Online",     desc: "Self-paced, any device", Icon: Monitor },
-  { value: "in-person",  label: "In-Person",  desc: "Cape Town training centre", Icon: MapPin },
+  { value: "in-person",  label: "In-Person",  desc: "In Zimbabwe; venue confirmed on enrolment", Icon: MapPin },
 ];
 
 export default function AcademyEnrolPage() {
@@ -55,10 +55,10 @@ export default function AcademyEnrolPage() {
     setSubmitting(true);
     setError("");
 
-    const modeLabel = form.mode === "online" ? "Online (Self-Paced)" : "In-Person (Cape Town)";
+    const modeLabel = form.mode === "online" ? "Online (Self-Paced)" : "In-Person (Zimbabwe)";
 
     try {
-      // Admin notification — goes to info@camluk.co.za (hardcoded in template dashboard)
+      // Admin notification — goes to info@camluk.co.zw (hardcoded in template dashboard)
       await emailjs.send(
         import.meta.env.VITE_EMAILJS_SERVICE_ID,
         import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
@@ -88,7 +88,7 @@ export default function AcademyEnrolPage() {
       setSubmitted(true);
     } catch {
       setError(
-        "Something went wrong. Please try again or email us directly at info@camluk.co.za"
+        "Something went wrong. Please try again or email us directly at info@camluk.co.zw"
       );
     } finally {
       setSubmitting(false);
@@ -195,7 +195,7 @@ export default function AcademyEnrolPage() {
                       name="phone"
                       value={form.phone}
                       onChange={handleChange}
-                      placeholder="+27 XX XXX XXXX"
+                      placeholder="+263 7X XXX XXXX"
                       className="w-full pl-10 pr-4 py-3 bg-secondary/40 border border-border/60 focus:border-primary/60 focus:outline-none text-foreground placeholder:text-muted-foreground/50 text-sm transition-colors"
                     />
                   </div>

@@ -1,6 +1,6 @@
 # Camluk Website
 
-The marketing website and online academy for **Camluk Technologies**, an IT services company based in Kensington, Cape Town, South Africa. The repo contains two independent React single-page applications:
+The marketing website and online academy for **Camluk Technologies**, a technology company based in Zimbabwe (camluk.co.zw) and the maker of **EzGro BusinessOS**. The repo contains two independent React single-page applications:
 
 - **`/` (root)** — the main company site: services overview, portfolio, contact, and an AI chat widget.
 - **`/academy`** — Camluk Academy, a separate course platform with authentication, payments, quizzes, and certificates.

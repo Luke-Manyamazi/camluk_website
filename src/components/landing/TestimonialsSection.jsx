@@ -43,7 +43,7 @@ export default function TestimonialsSection() {
           </div>
           <div className="lg:col-span-2 lg:pt-14">
             <p className="text-xl text-muted-foreground leading-relaxed">
-              Real results from real businesses across South Africa.
+              Real results from real businesses.
             </p>
           </div>
         </motion.div>

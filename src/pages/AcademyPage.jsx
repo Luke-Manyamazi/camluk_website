@@ -54,7 +54,7 @@ const courses = [
     tag: "Beginner–Intermediate",
     duration: "3 weeks · 15 hours",
     description:
-      "Master the tools used in every office in South Africa. Word, Excel and PowerPoint — from formatting documents to building real spreadsheets.",
+      "Master the tools used in every office. Word, Excel and PowerPoint — from formatting documents to building real spreadsheets.",
     learns: [
       "Word: formatting, tables & mail merge",
       "Excel: formulas, charts & pivot tables",
@@ -148,7 +148,7 @@ export default function AcademyPage() {
                 className="inline-flex items-center gap-2 text-xs font-mono text-primary uppercase tracking-[0.2em] mb-6 block"
               >
                 <span className="w-6 h-px bg-primary inline-block" />
-                Camluk Academy · Cape Town
+                Camluk Academy · Zimbabwe
               </motion.span>
 
               <motion.h1
@@ -161,7 +161,7 @@ export default function AcademyPage() {
               </motion.h1>
 
               <motion.p {...fadeUp(0.12)} className="text-xl text-muted-foreground leading-relaxed mb-10 max-w-md">
-                Practical IT training for beginners and professionals. In-person in Kensington, Cape Town — or online from anywhere.
+                Practical IT training for beginners and professionals. In-person in Zimbabwe — or online from anywhere.
               </motion.p>
 
               <motion.div {...fadeUp(0.16)} className="flex flex-wrap gap-4">
@@ -335,7 +335,7 @@ export default function AcademyPage() {
               </div>
               <h3 className="text-xl font-black text-foreground mb-3">Online</h3>
               <p className="text-muted-foreground leading-relaxed text-sm mb-6">
-                Live sessions via Google Meet or Zoom. Learn from anywhere in South Africa at a flexible schedule that fits your life.
+                Live sessions via Google Meet or Zoom. Learn from anywhere at a flexible schedule that fits your life.
               </p>
               <ul className="space-y-2">
                 {["Live instructor sessions", "Recordings to review after", "Chat support between sessions", "Digital certificate"].map(f => (
@@ -352,10 +352,10 @@ export default function AcademyPage() {
               </div>
               <h3 className="text-xl font-black text-foreground mb-3">In-Person</h3>
               <p className="text-muted-foreground leading-relaxed text-sm mb-3">
-                Hands-on training at our Kensington campus in Cape Town. Small class sizes, real equipment and direct instructor access.
+                Hands-on training in Zimbabwe; venue confirmed when you enrol. Small class sizes, real equipment and direct instructor access.
               </p>
               <p className="text-xs font-mono text-muted-foreground mb-6">
-                11th Street, Kensington, Cape Town 7405
+                Zimbabwe · contact us for venue and dates
               </p>
               <ul className="space-y-2">
                 {["Small classes (max 10)", "Real hardware for PC Repairs", "Printed study material", "Physical certificate"].map(f => (
@@ -396,7 +396,7 @@ export default function AcademyPage() {
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </button>
               <a
-                href="mailto:info@camluk.co.za?subject=Academy Enquiry"
+                href="mailto:info@camluk.co.zw?subject=Academy Enquiry"
                 className="inline-flex items-center gap-2 border-2 border-primary-foreground/40 text-primary-foreground font-semibold px-10 py-5 text-base hover:border-primary-foreground hover:bg-primary-foreground/10 transition-all w-full sm:w-auto justify-center"
               >
                 Email a Question
