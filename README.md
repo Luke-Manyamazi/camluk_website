@@ -31,7 +31,7 @@ The marketing website and online academy for **Camluk Technologies**, an IT serv
 - **Firebase** (Academy auth/data)
 - **PayFast** (Academy payments), **EmailJS** (contact form / enrolment emails)
 - **ESLint** + **TypeScript-checked JS** (`tsc` via `jsconfig.json`, no full TS migration)
-- Deployed to Afrihost via FTP on every push to `main` (`.github/workflows/deploy.yml`)
+- Deployed to cPanel hosting via FTP on every push to `main` (`.github/workflows/deploy.yml`)
 
 ## Project structure
 
@@ -51,7 +51,7 @@ The marketing website and online academy for **Camluk Technologies**, an IT serv
 │       ├── contexts/          # AuthContext (Firebase)
 │       ├── hooks/              # useProgress
 │       └── utils/               # payfast.js
-└── .github/workflows/deploy.yml  # FTP deploy to Afrihost on push to main
+└── .github/workflows/deploy.yml  # FTP deploy to cPanel hosting on push to main
 ```
 
 ## Getting started
@@ -102,4 +102,4 @@ Put these in a local `.env` file (already git-ignored) for development.
 
 ## Deployment
 
-Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the main site and deploys the `dist/` folder to the production server over FTP (Afrihost). The `chat-proxy.php` file used by the AI chatbot is excluded from the automated sync and lives on the server independently.
+Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the main site and deploys the `dist/` folder to the production server over FTP (cPanel hosting). Server details come from the `FTP_HOST`, `FTP_USERNAME` and `FTP_PASSWORD` repository secrets; the optional `FTP_SERVER_DIR` repository variable sets the target folder (for example `public_html/`). The `chat-proxy.php` file used by the AI chatbot is excluded from the automated sync and lives on the server independently.

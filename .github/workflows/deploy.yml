@@ -1,9 +1,11 @@
-name: Deploy to Afrihost via FTP
+name: Deploy to cPanel hosting via FTP
 
 on:
   push:
     branches:
       - main
+  # Allows a deploy to be started by hand from the GitHub Actions tab.
+  workflow_dispatch:
 
 env:
   # Opt into the newer Node.js 24 runner to stop the warnings
@@ -39,7 +41,12 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./dist/
-          server-dir: ./
+          # Folder on the server, relative to where the FTP account logs in.
+          # Set the FTP_SERVER_DIR repository variable (e.g. public_html/) when
+          # the FTP account opens in the home folder; leave unset when it
+          # opens directly in the website folder.
+          server-dir: ${{ vars.FTP_SERVER_DIR || './' }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftp' }}
           # Keep deployment resilient to slower FTP connections.
           timeout: 60000
           state-name: .ftp-deploy-sync-state.json
