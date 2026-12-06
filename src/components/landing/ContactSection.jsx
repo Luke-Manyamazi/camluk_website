@@ -14,7 +14,7 @@ const contactItems = [
   { Icon: MapPin, label: "Zimbabwe", value: "Serving businesses across Zimbabwe", href: null },
   { Icon: MapPin, label: "South Africa", value: "Serving businesses across South Africa", href: null },
   { Icon: Mail, label: "Email", value: "support@camluk.co.zw", href: "mailto:support@camluk.co.zw" },
-  { Icon: Globe, label: "Website", value: "www.camluk.co.za", href: "https://www.camluk.co.za" },
+  { Icon: Globe, label: "Website", value: "www.camluk.co.zw", href: "https://camluk.co.zw" },
 ];
 
 const schema = z.object({

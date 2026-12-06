@@ -923,16 +923,16 @@ The internet is a global network of computers connected by cables, fibre optics,
 The web is a service that runs on top of the internet. It is a collection of documents (web pages) and other resources, linked together by hyperlinks and accessed via URLs. Email, streaming, and gaming also run on the internet but are not the web.
 
 **How a Web Page Loads**
-1. You type a URL (e.g., www.camluk.co.za) in your browser
+1. You type a URL (e.g., www.camluk.co.zw) in your browser
 2. Your computer asks a DNS server to translate the domain name into an IP address
 3. Your browser sends an HTTP request to the web server at that IP address
 4. The server responds with HTML, CSS, and JavaScript files
 5. Your browser interprets those files and renders the page visually
 
 **URLs Explained**
-https://www.camluk.co.za/services
+https://www.camluk.co.zw/services
 • https:// — the protocol (secure HTTP)
-• www.camluk.co.za — the domain name
+• www.camluk.co.zw — the domain name
 • /services — the path (which page to load)`,
           },
           {
@@ -1083,7 +1083,7 @@ HTML elements can contain other elements. The contained element is called a chil
 • <hr> — horizontal rule (divider line)
 
 **Links & Images**
-• <a href="https://camluk.co.za">Click here</a> — hyperlink
+• <a href="https://camluk.co.zw">Click here</a> — hyperlink
 • <a href="about.html">About</a> — link to another page in your project
 • <img src="logo.png" alt="Camluk Logo"> — image (always include alt text)
 

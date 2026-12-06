@@ -22,7 +22,8 @@ Tagline: Empowering businesses with cutting-edge IT solutions, innovative softwa
 Address: 11th Street, Kensington, Cape Town, South Africa, 7405
 Phone: +27 62 107 1140
 Email: support@camluk.co.zw
-Website: www.camluk.co.za
+Website: www.camluk.co.zw
+Academy: academy.camluk.co.za
 
 MISSION
 To drive digital transformation by providing businesses with tailored IT solutions that foster growth, innovation, and efficiency. We bridge the gap between technology and business with scalable services that evolve with our clients.
