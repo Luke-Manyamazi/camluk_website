@@ -1,0 +1,22 @@
+Options -MultiViews
+RewriteEngine On
+
+# Let React Router handle every page; serve real files (PDFs, images) as-is.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [QSA,L]
+
+# Downloads always save instead of opening in a new tab.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(pdf|zip|docx|xlsx)$">
+    Header set Content-Disposition attachment
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType application/pdf "access plus 1 week"
+</IfModule>

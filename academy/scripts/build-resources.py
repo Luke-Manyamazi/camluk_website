@@ -139,7 +139,7 @@ def page_decor(label):
         canvas.setFont("Body", 8.5)
         canvas.setFillColor(GREY)
         canvas.drawRightString(w - 20 * mm, h - 14 * mm, label)
-        canvas.drawString(20 * mm, 12 * mm, "academy.camluk.co.za  ·  info@camluk.co.zw")
+        canvas.drawString(20 * mm, 12 * mm, "academy.camluk.co.zw  ·  info@camluk.co.zw")
         canvas.drawRightString(w - 20 * mm, 12 * mm, f"Page {doc.page}")
         canvas.restoreState()
     return draw

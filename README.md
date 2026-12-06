@@ -58,6 +58,8 @@ The marketing website and online academy for **Camluk Technologies**, an IT serv
 
 Lessons are text-first until videos are recorded: each lesson's notes live in `academy/src/data/courses.js` (`content`), and adding a YouTube/Vimeo link to a lesson's `videoUrl` shows the video above the notes.
 
+The Academy is served from `academy.camluk.co.zw` (cPanel subdomain, document root `public_html/academy`) and is deployed by the `academy-deploy` job in `.github/workflows/deploy.yml`. Its Firebase and PayFast settings come from the `VITE_FIREBASE_*` and `VITE_PAYFAST_*` repository secrets.
+
 Every lesson has a PDF of its notes, and every course has a workbook plus practice files (cheat sheets, a Word letter, an Excel workbook, a starter website). These are generated into `academy/public/resources/` — rebuild them after editing course content:
 
 ```bash
