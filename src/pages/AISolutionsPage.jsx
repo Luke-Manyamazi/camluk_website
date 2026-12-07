@@ -515,7 +515,7 @@ export default function AISolutionsPage() {
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </button>
               <a
-                href={`https://wa.me/27621071140?text=${encodeURIComponent("Hi! I'm interested in AI automation services.")}`}
+                href={`https://wa.me/263718604286?text=${encodeURIComponent("Hi! I'm interested in AI automation services.")}`}
                 target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 border-2 border-primary-foreground/40 text-primary-foreground font-semibold px-10 py-5 text-base hover:border-primary-foreground hover:bg-primary-foreground/10 transition-all w-full sm:w-auto justify-center"
               >
