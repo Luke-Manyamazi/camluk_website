@@ -169,7 +169,7 @@ const products = [
     status: "Early Access",
     pitch: "Your inbox, finally clean.",
     description:
-      "Chenesa connects to Gmail, Outlook, Yahoo, iCloud and any IMAP inbox. It uses AI to classify and permanently delete spam, marketing noise, social clutter and old read mail — while keeping every email that matters safe.",
+      "Chenesa connects to Gmail, Outlook, Yahoo, iCloud and any IMAP inbox. It uses AI to classify and clear out spam, marketing noise, social clutter and old read mail — while keeping every email that matters safe. Nothing is permanently deleted, and every run can be undone.",
     pricing: [
       { tier: "Free",  price: "$0",     note: "3 lifetime runs, 50 emails" },
       { tier: "Basic", price: "$7/mo",  note: "Unlimited runs, 500 emails/run", highlight: true },

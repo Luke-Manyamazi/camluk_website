@@ -8,8 +8,8 @@ const fadeUp = (delay = 0) => ({ initial: { opacity: 0, y: 24 }, whileInView: { 
 
 const cards = [
   { Icon: Target, title: "Our Mission", body: "To make useful technology accessible to businesses by turning manual processes, operational bottlenecks, and disconnected tools into simple working systems." },
-  { Icon: Eye, title: "Our Vision", body: "To become a trusted technology partner across Southern Africa and for remote clients, helping growing businesses operate with better systems." },
-  { Icon: Lightbulb, title: "What We Do", body: "IT support, business software, websites, WhatsApp Commerce, AI, automation, cloud deployment, and practical digital consulting." },
+  { Icon: Eye, title: "Our Vision", body: "To be a trusted technology partner for growing businesses, starting in Zimbabwe and reaching across Africa and beyond, helping them operate with better systems." },
+  { Icon: Lightbulb, title: "What We Do", body: "Business software, AI & automation, WhatsApp commerce, websites, cloud and IT support, plus our own products, including EzGro BusinessOS and Camluk Academy." },
   { Icon: Users, title: "Our Approach", body: "We start with the business problem, recommend the simplest useful solution, deliver it, and stay available to support what we build." },
 ];
 
@@ -31,7 +31,7 @@ export default function AboutSection({ onNavigate, nextSection }) {
               </div>
             </div>
             <div className="absolute -bottom-3 left-5 sm:left-8 bg-primary px-5 py-3 shadow-xl">
-              <p className="text-xs font-mono font-semibold text-primary-foreground uppercase tracking-widest">Southern Africa • Remote</p>
+              <p className="text-xs font-mono font-semibold text-primary-foreground uppercase tracking-widest">Masvingo, Zimbabwe • On-site & Remote</p>
             </div>
           </motion.div>
 

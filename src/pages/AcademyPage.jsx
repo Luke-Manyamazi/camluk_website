@@ -2,7 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import {
   ArrowRight, Monitor, Users, Award, Clock,
-  Check, MapPin, Wifi, BookOpen, ChevronRight
+  Check, Wifi, BookOpen, ChevronRight
 } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import Navbar from "@/components/landing/Navbar";
@@ -113,7 +113,7 @@ const courses = [
 
 const steps = [
   { n: "01", title: "Choose a course",      body: "Browse the catalogue and pick the course that fits your goals." },
-  { n: "02", title: "Enrol online",         body: "Fill in the enrolment form and select online or in-person delivery." },
+  { n: "02", title: "Enrol online",         body: "Fill in the enrolment form and choose the course that fits you." },
   { n: "03", title: "Start learning",       body: "Attend sessions, complete assignments and ask questions freely." },
   { n: "04", title: "Get your certificate", body: "Pass the final assessment and receive a Camluk Academy certificate." },
 ];
@@ -148,7 +148,7 @@ export default function AcademyPage() {
                 className="inline-flex items-center gap-2 text-xs font-mono text-primary uppercase tracking-[0.2em] mb-6 block"
               >
                 <span className="w-6 h-px bg-primary inline-block" />
-                Camluk Academy · Masvingo
+                Camluk Academy · Online
               </motion.span>
 
               <motion.h1
@@ -161,7 +161,7 @@ export default function AcademyPage() {
               </motion.h1>
 
               <motion.p {...fadeUp(0.12)} className="text-xl text-muted-foreground leading-relaxed mb-10 max-w-md">
-                Practical IT training for beginners and professionals. In-person in Masvingo — or online from anywhere.
+                Practical, self-paced IT courses for beginners and working professionals. Learn online, at your own pace, from anywhere.
               </motion.p>
 
               <motion.div {...fadeUp(0.16)} className="flex flex-wrap gap-4">
@@ -328,17 +328,17 @@ export default function AcademyPage() {
             <h2 className="text-4xl font-black tracking-tighter">Learn your way.</h2>
           </motion.div>
 
-          <div className="grid sm:grid-cols-2 gap-4">
+          <div className="grid gap-4 max-w-2xl">
             <motion.div {...fadeUp(0)} className="group border border-border/60 hover:border-primary/40 p-8 lg:p-10 transition-colors">
               <div className="w-12 h-12 border border-border/60 group-hover:border-primary/40 flex items-center justify-center mb-6 transition-colors">
                 <Wifi className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
               </div>
-              <h3 className="text-xl font-black text-foreground mb-3">Online</h3>
+              <h3 className="text-xl font-black text-foreground mb-3">Online & self-paced</h3>
               <p className="text-muted-foreground leading-relaxed text-sm mb-6">
-                Live sessions via Google Meet or Zoom. Learn from anywhere in South Africa at a flexible schedule that fits your life.
+                Self-paced courses you can take on any device, from anywhere, on a schedule that fits your life.
               </p>
               <ul className="space-y-2">
-                {["Live instructor sessions", "Recordings to review after", "Chat support between sessions", "Digital certificate"].map(f => (
+                {["Learn at your own pace", "Quizzes to check your progress", "Support when you get stuck", "Certificate of completion"].map(f => (
                   <li key={f} className="flex items-center gap-2 text-sm text-muted-foreground">
                     <Check className="w-3.5 h-3.5 text-primary shrink-0" /> {f}
                   </li>
@@ -346,25 +346,6 @@ export default function AcademyPage() {
               </ul>
             </motion.div>
 
-            <motion.div {...fadeUp(0.08)} className="group border border-border/60 hover:border-primary/40 p-8 lg:p-10 transition-colors">
-              <div className="w-12 h-12 border border-border/60 group-hover:border-primary/40 flex items-center justify-center mb-6 transition-colors">
-                <MapPin className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
-              </div>
-              <h3 className="text-xl font-black text-foreground mb-3">In-Person</h3>
-              <p className="text-muted-foreground leading-relaxed text-sm mb-3">
-                Hands-on training at our Majange campus in Masvingo. Small class sizes, real equipment and direct instructor access.
-              </p>
-              <p className="text-xs font-mono text-muted-foreground mb-6">
-                3099 Zambuko Street, Majange, Masvingo, Zimbabwe
-              </p>
-              <ul className="space-y-2">
-                {["Small classes (max 10)", "Real hardware for PC Repairs", "Printed study material", "Physical certificate"].map(f => (
-                  <li key={f} className="flex items-center gap-2 text-sm text-muted-foreground">
-                    <Check className="w-3.5 h-3.5 text-primary shrink-0" /> {f}
-                  </li>
-                ))}
-              </ul>
-            </motion.div>
           </div>
         </div>
       </section>
@@ -402,7 +383,7 @@ export default function AcademyPage() {
                 Email a Question
               </a>
               <p className="text-xs text-primary-foreground/50 font-mono text-center sm:text-right">
-                Online & in-person · Starting from R199 · Certificate included
+                Online · Self-paced · Starting from R199 · Certificate included
               </p>
             </motion.div>
           </div>

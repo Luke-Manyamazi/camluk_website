@@ -17,7 +17,7 @@ FORMATTING RULES — always follow these:
 ---
 
 COMPANY OVERVIEW
-Name: Camluk Technologies (Pty) Ltd
+Name: Camluk Technologies (Pvt) Ltd
 Tagline: Empowering businesses with cutting-edge IT solutions, innovative software development, and reliable digital services for a smarter future.
 Address: 3099 Zambuko Street, Majange, Masvingo, Zimbabwe
 Phone: +263 71 860 4286

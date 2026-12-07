@@ -8,6 +8,7 @@ import logo from "@/assets/camluk_logo.jpg";
 const navLinks = [
   { label: "Home", sectionId: "home" },
   { label: "Services", sectionId: "services" },
+  { label: "EzGro BusinessOS", sectionId: "ezgro" },
   { label: "How We Work", sectionId: "process" },
   { label: "About", sectionId: "about" },
   { label: "Who We Serve", sectionId: "clients" },

@@ -9,9 +9,9 @@ const STOCK_IMAGES = {
 };
 
 const slides = [
-  { image: STOCK_IMAGES.business, position: "62% center", alt: "African business team collaborating in a modern office", eyebrow: "Simply Automated", title: "Technology that works around your business — not the other way around.", ctas: [{ label: "Enquire", action: "contact" }, { label: "Explore Services", action: "services" }] },
+  { image: STOCK_IMAGES.business, position: "62% center", alt: "African business team collaborating in a modern office", eyebrow: "Simply Automated. Built for Business.", title: "Technology that works around your business — not the other way around.", ctas: [{ label: "Enquire", action: "contact" }, { label: "Explore Services", action: "services" }] },
   { image: STOCK_IMAGES.software, position: "70% center", alt: "African businesswoman working on a laptop in a modern office", eyebrow: "Business Software", title: "Run customers, sales, stock and operations from one clear system.", ctas: [{ label: "Enquire", action: "contact" }, { label: "See Business Software", action: "services" }] },
-  { image: STOCK_IMAGES.whatsapp, position: "65% center", alt: "African business professional using a smartphone in a modern office", eyebrow: "WhatsApp Commerce", title: "Turn everyday customer conversations into structured business workflows.", ctas: [{ label: "Enquire", action: "contact" }, { label: "Explore Services", action: "services" }] },
+  { image: STOCK_IMAGES.whatsapp, position: "65% center", alt: "African business professional using a smartphone in a modern office", eyebrow: "EzGro BusinessOS · WhatsApp Commerce", title: "Sell on WhatsApp. Grow on autopilot.", ctas: [{ label: "Enquire", action: "contact" }, { label: "See EzGro BusinessOS", action: "ezgro" }] },
   { image: STOCK_IMAGES.retail, position: "65% center", alt: "Young African entrepreneur planning business strategy on a tablet", eyebrow: "AI • Automation • Cloud", title: "Remove repetitive work and give your team better information.", ctas: [{ label: "Enquire", action: "contact" }, { label: "How We Work", action: "process" }] },
   { image: STOCK_IMAGES.business, position: "35% center", alt: "African business professionals collaborating around technology", eyebrow: "Web Development", title: "Build a digital presence that earns trust and creates opportunities.", ctas: [{ label: "Enquire", action: "contact" }, { label: "Why Camluk", action: "why-us" }] },
 ];
@@ -29,7 +29,7 @@ export default function HeroSection({ onNavigate }) {
   }, [paused, next]);
 
   const handleCTA = (action) => {
-    if (onNavigate && ["contact", "services", "process", "why-us"].includes(action)) { onNavigate(action); return; }
+    if (onNavigate && ["contact", "services", "ezgro", "process", "why-us"].includes(action)) { onNavigate(action); return; }
     document.getElementById(action)?.scrollIntoView({ behavior: "smooth" });
   };
 

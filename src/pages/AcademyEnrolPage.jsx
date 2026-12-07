@@ -4,7 +4,7 @@ import { useNavigate, useSearchParams } from "react-router-dom";
 import {
   GraduationCap, ArrowRight, CheckCircle2, ArrowLeft,
   User, Mail, Phone, BookOpen, MessageSquare, Loader2,
-  Monitor, MapPin
+  Monitor
 } from "lucide-react";
 import emailjs from "@emailjs/browser";
 import Navbar from "@/components/landing/Navbar";
@@ -19,7 +19,6 @@ const courses = [
 
 const modes = [
   { value: "online",     label: "Online",     desc: "Self-paced, any device", Icon: Monitor },
-  { value: "in-person",  label: "In-Person",  desc: "Masvingo training centre", Icon: MapPin },
 ];
 
 export default function AcademyEnrolPage() {
@@ -55,7 +54,7 @@ export default function AcademyEnrolPage() {
     setSubmitting(true);
     setError("");
 
-    const modeLabel = form.mode === "online" ? "Online (Self-Paced)" : "In-Person (Masvingo)";
+    const modeLabel = "Online (Self-Paced)";
 
     try {
       // Admin notification — goes to info@camluk.co.zw (hardcoded in template dashboard)
