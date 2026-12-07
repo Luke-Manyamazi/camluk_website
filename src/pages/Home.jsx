@@ -6,14 +6,15 @@ import HeroSection from "../components/landing/HeroSection";
 import AboutSection from "../components/landing/AboutSection";
 import ServicesSection from "../components/landing/ServicesSection";
 import EzGroSection from "../components/landing/EzGroSection";
+import AcademySection from "../components/landing/AcademySection";
 import ProcessSection from "../components/landing/ProcessSection";
 import ClientsSection from "../components/landing/ClientsSection";
 import WhyChooseSection from "../components/landing/WhyChooseSection";
 import ContactSection from "../components/landing/ContactSection";
 import { SOCIALS } from "../lib/socials";
 
-const SECTIONS = ["home", "services", "ezgro", "process", "about", "clients", "why-us", "contact"];
-const SECTION_LABELS = { home: "Home", services: "Services", ezgro: "EzGro BusinessOS", process: "How We Work", about: "About", clients: "Who We Serve", "why-us": "Why Camluk", contact: "Contact" };
+const SECTIONS = ["home", "services", "ezgro", "academy", "process", "about", "clients", "why-us", "contact"];
+const SECTION_LABELS = { home: "Home", services: "Services", ezgro: "EzGro BusinessOS", academy: "Academy", process: "How We Work", about: "About", clients: "Who We Serve", "why-us": "Why Camluk", contact: "Contact" };
 
 const sectionVariants = {
   enter: (direction) => ({ y: direction > 0 ? "100%" : "-100%", opacity: 0 }),
@@ -58,6 +59,7 @@ export default function Home() {
       case "home": return <HeroSection onNavigate={handleNavigate} nextSection={nextSection} />;
       case "services": return <ServicesSection onNavigate={handleNavigate} nextSection={nextSection} />;
       case "ezgro": return <EzGroSection onNavigate={handleNavigate} nextSection={nextSection} />;
+      case "academy": return <AcademySection onNavigate={handleNavigate} nextSection={nextSection} />;
       case "process": return <ProcessSection onNavigate={handleNavigate} nextSection={nextSection} />;
       case "about": return <AboutSection onNavigate={handleNavigate} nextSection={nextSection} />;
       case "clients": return <ClientsSection onNavigate={handleNavigate} nextSection={nextSection} />;

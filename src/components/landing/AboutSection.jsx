@@ -9,7 +9,7 @@ const fadeUp = (delay = 0) => ({ initial: { opacity: 0, y: 24 }, whileInView: { 
 const cards = [
   { Icon: Target, title: "Our Mission", body: "To make useful technology accessible to businesses by turning manual processes, operational bottlenecks, and disconnected tools into simple working systems." },
   { Icon: Eye, title: "Our Vision", body: "To be a trusted technology partner for growing businesses, starting in Zimbabwe and reaching across Africa and beyond, helping them operate with better systems." },
-  { Icon: Lightbulb, title: "What We Do", body: "Business software, AI & automation, WhatsApp commerce, websites, cloud and IT support, plus our own products, including EzGro BusinessOS and Camluk Academy." },
+  { Icon: Lightbulb, title: "What We Do", body: <>Business software, AI & automation, WhatsApp commerce, websites, cloud and IT support, plus our own products, including EzGro BusinessOS and <a href="https://academy.camluk.co.zw/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Camluk Academy</a>.</> },
   { Icon: Users, title: "Our Approach", body: "We start with the business problem, recommend the simplest useful solution, deliver it, and stay available to support what we build." },
 ];
 
