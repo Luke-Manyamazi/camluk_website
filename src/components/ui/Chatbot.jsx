@@ -19,7 +19,7 @@ FORMATTING RULES — always follow these:
 COMPANY OVERVIEW
 Name: Camluk Technologies (Pty) Ltd
 Tagline: Empowering businesses with cutting-edge IT solutions, innovative software development, and reliable digital services for a smarter future.
-Address: 11th Street, Kensington, Cape Town, South Africa, 7405
+Address: 3099 Zambuko Street, Majange, Masvingo, Zimbabwe
 Phone: +263 71 860 4286
 Email (general enquiries): info@camluk.co.zw
 Email (existing client support): support@camluk.co.zw
@@ -30,7 +30,7 @@ MISSION
 To drive digital transformation by providing businesses with tailored IT solutions that foster growth, innovation, and efficiency. We bridge the gap between technology and business with scalable services that evolve with our clients.
 
 VISION
-To become a key player in the digital landscape — within South Africa, across Africa, and ultimately globally. Starting from Cape Town and expanding into key cities and regions across Southern Africa.
+To become a key player in the digital landscape — within Zimbabwe and South Africa, across Africa, and ultimately globally. Starting from Masvingo and expanding into key cities and regions across Southern Africa.
 
 ---
 

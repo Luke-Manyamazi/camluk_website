@@ -148,7 +148,7 @@ export default function AcademyPage() {
                 className="inline-flex items-center gap-2 text-xs font-mono text-primary uppercase tracking-[0.2em] mb-6 block"
               >
                 <span className="w-6 h-px bg-primary inline-block" />
-                Camluk Academy · Cape Town
+                Camluk Academy · Masvingo
               </motion.span>
 
               <motion.h1
@@ -161,7 +161,7 @@ export default function AcademyPage() {
               </motion.h1>
 
               <motion.p {...fadeUp(0.12)} className="text-xl text-muted-foreground leading-relaxed mb-10 max-w-md">
-                Practical IT training for beginners and professionals. In-person in Kensington, Cape Town — or online from anywhere.
+                Practical IT training for beginners and professionals. In-person in Masvingo — or online from anywhere.
               </motion.p>
 
               <motion.div {...fadeUp(0.16)} className="flex flex-wrap gap-4">
@@ -352,10 +352,10 @@ export default function AcademyPage() {
               </div>
               <h3 className="text-xl font-black text-foreground mb-3">In-Person</h3>
               <p className="text-muted-foreground leading-relaxed text-sm mb-3">
-                Hands-on training at our Kensington campus in Cape Town. Small class sizes, real equipment and direct instructor access.
+                Hands-on training at our Majange campus in Masvingo. Small class sizes, real equipment and direct instructor access.
               </p>
               <p className="text-xs font-mono text-muted-foreground mb-6">
-                11th Street, Kensington, Cape Town 7405
+                3099 Zambuko Street, Majange, Masvingo, Zimbabwe
               </p>
               <ul className="space-y-2">
                 {["Small classes (max 10)", "Real hardware for PC Repairs", "Printed study material", "Physical certificate"].map(f => (

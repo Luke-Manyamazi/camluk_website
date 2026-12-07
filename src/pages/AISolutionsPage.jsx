@@ -311,7 +311,7 @@ export default function AISolutionsPage() {
           </motion.h1>
 
           <motion.p {...fadeUp(0.12)} className="text-xl text-muted-foreground max-w-xl leading-relaxed mb-10">
-            AI products, industry solutions and automation services — built by a Cape Town team for real business problems.
+            AI products, industry solutions and automation services — built by a Zimbabwean team for real business problems.
           </motion.p>
 
           <motion.div {...fadeUp(0.16)} className="flex flex-wrap gap-4">

@@ -11,6 +11,7 @@ import { SOCIALS, WHATSAPP_NUMBER } from "@/lib/socials";
 const CONTACT_IMAGE = "https://images.pexels.com/photos/30677719/pexels-photo-30677719.jpeg?auto=compress&cs=tinysrgb&w=2000";
 
 const contactItems = [
+  { Icon: MapPin, label: "Office", value: "3099 Zambuko Street, Majange, Masvingo, Zimbabwe", href: "https://www.google.com/maps/search/?api=1&query=3099+Zambuko+Street+Majange+Masvingo+Zimbabwe" },
   { Icon: MapPin, label: "Zimbabwe", value: "Serving businesses across Zimbabwe", href: null },
   { Icon: MapPin, label: "South Africa", value: "Serving businesses across South Africa", href: null },
   { Icon: Mail, label: "General enquiries", value: "info@camluk.co.zw", href: "mailto:info@camluk.co.zw" },

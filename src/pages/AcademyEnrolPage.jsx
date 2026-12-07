@@ -19,7 +19,7 @@ const courses = [
 
 const modes = [
   { value: "online",     label: "Online",     desc: "Self-paced, any device", Icon: Monitor },
-  { value: "in-person",  label: "In-Person",  desc: "Cape Town training centre", Icon: MapPin },
+  { value: "in-person",  label: "In-Person",  desc: "Masvingo training centre", Icon: MapPin },
 ];
 
 export default function AcademyEnrolPage() {
@@ -55,7 +55,7 @@ export default function AcademyEnrolPage() {
     setSubmitting(true);
     setError("");
 
-    const modeLabel = form.mode === "online" ? "Online (Self-Paced)" : "In-Person (Cape Town)";
+    const modeLabel = form.mode === "online" ? "Online (Self-Paced)" : "In-Person (Masvingo)";
 
     try {
       // Admin notification — goes to info@camluk.co.zw (hardcoded in template dashboard)
