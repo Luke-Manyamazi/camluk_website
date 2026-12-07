@@ -6,9 +6,9 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import emailjs from "@emailjs/browser";
 import toast from "react-hot-toast";
+import { SOCIALS, WHATSAPP_NUMBER } from "@/lib/socials";
 
 const CONTACT_IMAGE = "https://images.pexels.com/photos/30677719/pexels-photo-30677719.jpeg?auto=compress&cs=tinysrgb&w=2000";
-const WHATSAPP_NUMBER = "263718604286";
 
 const contactItems = [
   { Icon: MapPin, label: "Zimbabwe", value: "Serving businesses across Zimbabwe", href: null },
@@ -80,6 +80,14 @@ export default function ContactSection() {
                 const inner = <><div className="w-9 h-9 border border-border/60 group-hover:border-primary/40 flex items-center justify-center shrink-0 transition-colors"><Icon className="w-4 h-4 text-muted-foreground group-hover:text-primary transition-colors" /></div><div className="flex-1 min-w-0"><p className="text-xs font-mono text-muted-foreground uppercase tracking-widest mb-0.5">{label}</p><p className="text-sm font-medium text-foreground whitespace-pre-line">{value}</p></div>{href && <ArrowUpRight className="w-4 h-4 text-muted-foreground opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />}</>;
                 return href ? <a key={label} href={href} target={href.startsWith("http") ? "_blank" : undefined} rel={href.startsWith("http") ? "noopener noreferrer" : undefined} className="group flex items-center gap-4 py-5 hover:bg-card/20 -mx-2 px-2 transition-colors">{inner}</a> : <div key={label} className="group flex items-center gap-4 py-5">{inner}</div>;
               })}
+            </div>
+            <div className="mt-8">
+              <p className="text-xs font-mono text-muted-foreground uppercase tracking-widest mb-4">Follow Camluk</p>
+              <div className="flex flex-wrap gap-2">
+                {SOCIALS.map(({ name, href, Icon }) => (
+                  <a key={name} href={href} target="_blank" rel="noopener noreferrer" aria-label={`Camluk Technologies on ${name}`} title={name} className="w-10 h-10 border border-border/60 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/50 transition-colors"><Icon className="w-4 h-4" /></a>
+                ))}
+              </div>
             </div>
             <div className="mt-8 rounded-none border border-border/60 bg-card/20 p-5">
               <p className="text-xs font-mono text-muted-foreground uppercase tracking-widest mb-2">One team. One contact point.</p>

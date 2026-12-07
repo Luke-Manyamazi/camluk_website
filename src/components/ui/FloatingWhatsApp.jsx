@@ -1,7 +1,8 @@
 import { FaWhatsapp } from "react-icons/fa";
+import { WHATSAPP_NUMBER } from "@/lib/socials";
 
 export default function WhatsAppFloat() {
-  const phoneNumber = "263718604286"; // no +, no spaces
+  const phoneNumber = WHATSAPP_NUMBER;
   const message = "Hello, I'm interested in your services";
 
   const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;

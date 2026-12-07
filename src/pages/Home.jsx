@@ -9,6 +9,7 @@ import ProcessSection from "../components/landing/ProcessSection";
 import ClientsSection from "../components/landing/ClientsSection";
 import WhyChooseSection from "../components/landing/WhyChooseSection";
 import ContactSection from "../components/landing/ContactSection";
+import { SOCIALS } from "../lib/socials";
 
 const SECTIONS = ["home", "services", "process", "about", "clients", "why-us", "contact"];
 const SECTION_LABELS = { home: "Home", services: "Services", process: "How We Work", about: "About", clients: "Who We Serve", "why-us": "Why Camluk", contact: "Contact" };
@@ -93,6 +94,10 @@ export default function Home() {
           <span>© 2026 Camluk Technologies. All rights reserved.</span>
           <span className="text-border">|</span>
           <a href="mailto:support@camluk.co.zw" className="hover:text-foreground transition-colors">support@camluk.co.zw</a>
+          <span className="text-border hidden sm:inline">|</span>
+          <span className="hidden sm:flex items-center gap-3">
+            {SOCIALS.map(({ name, href, Icon }) => <a key={name} href={href} target="_blank" rel="noopener noreferrer" aria-label={`Camluk Technologies on ${name}`} title={name} className="hover:text-primary transition-colors"><Icon className="w-3.5 h-3.5" /></a>)}
+          </span>
         </div>
       </div>
 
