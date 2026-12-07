@@ -93,7 +93,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto flex items-center justify-center gap-3 text-[10px] sm:text-xs text-muted-foreground">
           <span>© 2026 Camluk Technologies. All rights reserved.</span>
           <span className="text-border">|</span>
-          <a href="mailto:support@camluk.co.zw" className="hover:text-foreground transition-colors">support@camluk.co.zw</a>
+          <a href="mailto:info@camluk.co.zw" className="hover:text-foreground transition-colors">info@camluk.co.zw</a>
           <span className="text-border hidden sm:inline">|</span>
           <span className="hidden sm:flex items-center gap-3">
             {SOCIALS.map(({ name, href, Icon }) => <a key={name} href={href} target="_blank" rel="noopener noreferrer" aria-label={`Camluk Technologies on ${name}`} title={name} className="hover:text-primary transition-colors"><Icon className="w-3.5 h-3.5" /></a>)}

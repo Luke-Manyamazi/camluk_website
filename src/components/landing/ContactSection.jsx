@@ -13,7 +13,8 @@ const CONTACT_IMAGE = "https://images.pexels.com/photos/30677719/pexels-photo-30
 const contactItems = [
   { Icon: MapPin, label: "Zimbabwe", value: "Serving businesses across Zimbabwe", href: null },
   { Icon: MapPin, label: "South Africa", value: "Serving businesses across South Africa", href: null },
-  { Icon: Mail, label: "Email", value: "support@camluk.co.zw", href: "mailto:support@camluk.co.zw" },
+  { Icon: Mail, label: "General enquiries", value: "info@camluk.co.zw", href: "mailto:info@camluk.co.zw" },
+  { Icon: Mail, label: "Client support", value: "support@camluk.co.zw", href: "mailto:support@camluk.co.zw" },
   { Icon: Globe, label: "Website", value: "www.camluk.co.zw", href: "https://camluk.co.zw" },
 ];
 

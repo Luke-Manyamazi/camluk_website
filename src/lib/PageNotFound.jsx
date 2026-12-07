@@ -43,7 +43,7 @@ export default function PageNotFound() {
           </div>
         </div>
       </main>
-      <div className="fixed bottom-0 inset-x-0 z-30 border-t border-border/40 bg-background/90 backdrop-blur-md px-4 py-2.5"><div className="max-w-7xl mx-auto flex items-center justify-center gap-3 text-[10px] sm:text-xs text-muted-foreground"><span>© 2026 Camluk Technologies. All rights reserved.</span><span className="text-border">|</span><a href="mailto:support@camluk.co.zw" className="hover:text-foreground transition-colors">support@camluk.co.zw</a></div></div>
+      <div className="fixed bottom-0 inset-x-0 z-30 border-t border-border/40 bg-background/90 backdrop-blur-md px-4 py-2.5"><div className="max-w-7xl mx-auto flex items-center justify-center gap-3 text-[10px] sm:text-xs text-muted-foreground"><span>© 2026 Camluk Technologies. All rights reserved.</span><span className="text-border">|</span><a href="mailto:info@camluk.co.zw" className="hover:text-foreground transition-colors">info@camluk.co.zw</a></div></div>
     </div>
   );
 }
