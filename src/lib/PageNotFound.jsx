@@ -9,9 +9,7 @@ export default function PageNotFound() {
 
   const suggestions = [
     { label: "Home", path: "/" },
-    { label: "AI Solutions", path: "/ai-solutions" },
-    { label: "Academy", path: "/academy" },
-    { label: "Portfolio", path: "/portfolio" },
+    { label: "Academy", path: "https://academy.camluk.co.zw/" },
   ];
 
   return (
@@ -36,7 +34,7 @@ export default function PageNotFound() {
               <div>
                 <p className="text-xs font-mono text-muted-foreground uppercase tracking-widest mb-4">Or go to</p>
                 <div className="divide-y divide-border/40 border-t border-border/40">
-                  {suggestions.map(({ label, path }) => <button key={path} onClick={() => navigate(path)} className="group w-full flex items-center justify-between py-3.5 hover:bg-card/30 -mx-2 px-2 transition-colors text-left"><span className="text-sm font-semibold text-foreground group-hover:text-primary transition-colors">{label}</span><ChevronRight className="w-4 h-4 text-muted-foreground group-hover:text-primary group-hover:translate-x-0.5 transition-all" /></button>)}
+                  {suggestions.map(({ label, path }) => <button key={path} onClick={() => (path.startsWith("http") ? (window.location.href = path) : navigate(path))} className="group w-full flex items-center justify-between py-3.5 hover:bg-card/30 -mx-2 px-2 transition-colors text-left"><span className="text-sm font-semibold text-foreground group-hover:text-primary transition-colors">{label}</span><ChevronRight className="w-4 h-4 text-muted-foreground group-hover:text-primary group-hover:translate-x-0.5 transition-all" /></button>)}
                 </div>
               </div>
             </motion.div>

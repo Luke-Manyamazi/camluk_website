@@ -9,6 +9,7 @@ const navLinks = [
   { label: "Home", sectionId: "home" },
   { label: "Services", sectionId: "services" },
   { label: "EzGro BusinessOS", sectionId: "ezgro" },
+  { label: "Academy", sectionId: "academy" },
   { label: "How We Work", sectionId: "process" },
   { label: "About", sectionId: "about" },
   { label: "Who We Serve", sectionId: "clients" },
