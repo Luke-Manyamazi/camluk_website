@@ -109,6 +109,8 @@ export default function Home() {
           <span>© 2026 Camluk Technologies (Pvt) Ltd. All rights reserved.</span>
           <span className="text-border">|</span>
           <a href="mailto:info@camluk.co.zw" className="hover:text-foreground transition-colors">info@camluk.co.zw</a>
+          <span className="text-border">|</span>
+          <a href="/privacy/" className="hover:text-foreground transition-colors">Privacy</a>
           <span className="text-border hidden sm:inline">|</span>
           <span className="hidden sm:flex items-center gap-3">
             {SOCIALS.map(({ name, href, Icon }) => <a key={name} href={href} target="_blank" rel="noopener noreferrer" aria-label={`Camluk Technologies on ${name}`} title={name} className="hover:text-primary transition-colors"><Icon className="w-3.5 h-3.5" /></a>)}
