@@ -26,6 +26,8 @@ export default function Home() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [direction, setDirection] = useState(1);
   const touchStartY = React.useRef(null);
+  const touchEdges = React.useRef({ top: true, bottom: true });
+  const scrollRef = React.useRef(null);
   const isAnimating = React.useRef(false);
 
   const navigateTo = useCallback((indexOrId) => {
@@ -42,11 +44,20 @@ export default function Home() {
     setTimeout(() => { isAnimating.current = false; }, 850);
   }, [navigateTo]);
 
-  const handleTouchStart = useCallback((event) => { touchStartY.current = event.touches[0].clientY; }, []);
+  const handleTouchStart = useCallback((event) => {
+    touchStartY.current = event.touches[0].clientY;
+    // Only change section when the swipe starts at the top or bottom edge of
+    // the current section, so long sections can be scrolled normally.
+    const el = scrollRef.current;
+    touchEdges.current = el
+      ? { top: el.scrollTop <= 2, bottom: el.scrollTop + el.clientHeight >= el.scrollHeight - 2 }
+      : { top: true, bottom: true };
+  }, []);
   const handleTouchEnd = useCallback((event) => {
     if (touchStartY.current === null) return;
     const delta = touchStartY.current - event.changedTouches[0].clientY;
-    if (Math.abs(delta) > 50) handleNavigate(currentIndex + (delta > 0 ? 1 : -1));
+    if (delta > 80 && touchEdges.current.bottom) handleNavigate(currentIndex + 1);
+    else if (delta < -80 && touchEdges.current.top) handleNavigate(currentIndex - 1);
     touchStartY.current = null;
   }, [currentIndex, handleNavigate]);
 
@@ -73,7 +84,7 @@ export default function Home() {
     <div className="fixed inset-0 bg-[#0d0d0d] text-foreground font-inter overflow-hidden" onTouchStart={handleTouchStart} onTouchEnd={handleTouchEnd}>
       <Navbar onNavigate={handleNavigate} currentSection={currentSection} />
       <AnimatePresence mode="wait" custom={direction}>
-        <motion.div key={currentSection} custom={direction} variants={sectionVariants} initial="enter" animate="center" exit="exit" className="absolute inset-0 overflow-y-auto pb-16" style={{ scrollbarWidth: "none" }}>
+        <motion.div ref={scrollRef} key={currentSection} custom={direction} variants={sectionVariants} initial="enter" animate="center" exit="exit" className="absolute inset-0 overflow-y-auto overscroll-contain pb-36 sm:pb-16" style={{ scrollbarWidth: "none" }}>
           {renderSection(currentSection)}
         </motion.div>
       </AnimatePresence>
@@ -105,7 +116,7 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="fixed right-4 top-1/2 -translate-y-1/2 z-40 flex flex-col gap-2" aria-label="Section navigation">
+      <div className="fixed right-4 top-1/2 -translate-y-1/2 z-40 hidden sm:flex flex-col gap-2" aria-label="Section navigation">
         {SECTIONS.map((section, index) => <button key={section} onClick={() => handleNavigate(index)} title={SECTION_LABELS[section]} className={`w-1.5 transition-all duration-300 ${index === currentIndex ? "h-8 bg-primary" : "h-2 bg-white/20 hover:bg-white/50"}`} aria-label={`Go to ${SECTION_LABELS[section]} section`} />)}
       </div>
     </div>

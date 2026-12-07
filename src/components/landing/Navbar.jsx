@@ -52,12 +52,12 @@ export default function Navbar({ onNavigate, currentSection }) {
         <div className="flex items-center justify-between h-16 lg:h-20">
           <motion.div className="flex items-center gap-2.5 cursor-pointer" whileHover={{ scale: 1.02 }} onClick={() => handleNavClick({ sectionId: "home" })}>
             <div className="w-9 h-9 rounded-lg overflow-hidden"><img src={logo} alt="CL Camluk Technologies logo" className="w-full h-full object-cover" /></div>
-            <span className="text-base sm:text-lg font-bold tracking-tight text-foreground">Camluk Technologies</span>
+            <span className="text-sm sm:text-lg font-bold tracking-tight text-foreground whitespace-nowrap">Camluk Technologies</span>
           </motion.div>
-          <div className="absolute left-1/2 -translate-x-1/2">
+          <div className="shrink-0 lg:absolute lg:left-1/2 lg:-translate-x-1/2">
             <Button aria-label="Open navigation menu" className="bg-white/5 text-white border border-white/10 px-5 py-2 rounded-full text-[10px] font-semibold uppercase tracking-[0.24em] hover:bg-white/10" onClick={() => setMobileOpen(!mobileOpen)}>Navigate</Button>
           </div>
-          <div className="w-[140px]" />
+          <div className="hidden lg:block w-[140px]" />
         </div>
       </div>
       <AnimatePresence>
